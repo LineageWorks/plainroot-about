@@ -20,3 +20,7 @@ meson compile -C builddir
 Run it from a Wayland session with `./builddir/lattice-about`. The app looks
 for DejaVu Sans or Liberation Sans in common system font directories. An
 alternate font can be passed as the first argument.
+
+## License
+
+Copyright © 2026 Alexei Nasra. This project is licensed under the GNU General Public License, version 3 or any later version. See [LICENSE](LICENSE).
