@@ -2,8 +2,7 @@
 
 `lattice-about` is a small standalone About Lattice Desktop application built
 with `lattice-toolkit` and `lattice-ui`. It introduces the project, its design
-principles, and the roles of the shared libraries. It is separate from
-`lattice-appearance` and does not change appearance settings.
+principles, and the roles of the shared libraries.
 
 ## Build
 
