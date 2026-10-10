@@ -15,6 +15,7 @@ class AboutUi final {
   AboutUi& operator=(const AboutUi&) = delete;
 
   bool initialize(const std::string& font_path,
+                  const char* language_tag,
                   lattice_ui_button_activated_fn close_callback,
                   void* close_user_data, std::string* error);
   lattice_ui_context* context() const noexcept { return context_; }

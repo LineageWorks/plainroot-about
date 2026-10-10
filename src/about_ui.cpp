@@ -1,11 +1,15 @@
 #include "about_ui.hpp"
 
+#include <lattice/i18n/i18n.h>
+
 #include <fstream>
 #include <iterator>
 #include <string_view>
 
 namespace lattice::about {
 namespace {
+
+#define _(message) lattice_i18n_gettext_v1("lattice-about", message)
 
 uint32_t length(const char* text) {
   return static_cast<uint32_t>(std::string_view(text).size());
@@ -22,6 +26,7 @@ AboutUi::~AboutUi() {
 }
 
 bool AboutUi::initialize(const std::string& font_path,
+                         const char* language_tag,
                          lattice_ui_button_activated_fn close_callback,
                          void* close_user_data, std::string* error) {
   std::ifstream font(font_path, std::ios::binary);
@@ -48,7 +53,7 @@ bool AboutUi::initialize(const std::string& font_path,
   options_v1.font_data = font_data_.data();
   options_v1.font_data_size = font_data_.size();
   options_v1.text_direction = LATTICE_UI_TEXT_LTR;
-  options_v1.language = "en-US";
+  options_v1.language = language_tag;
   lattice_ui_context_options_v2 options_v2{};
   options_v2.struct_size = sizeof(options_v2);
   options_v2.base = options_v1;
@@ -94,57 +99,59 @@ bool AboutUi::build(lattice_ui_button_activated_fn close_callback,
   if (!append(scroll, padding, error) || !append(padding, content, error))
     return false;
 
-  if (!add_label(content, "Lattice Desktop", LATTICE_UI_COLOR_ON_SURFACE_V3,
+  if (!add_label(content, _("Lattice Desktop"), LATTICE_UI_COLOR_ON_SURFACE_V3,
                  error) ||
-      !add_label(content, "A Wayland desktop for PraxionLinux.",
+      !add_label(content, _("A Wayland desktop for PraxionLinux."),
                  LATTICE_UI_COLOR_PRIMARY_V3, error) ||
-      !add_label(content, "About the project",
+      !add_label(content, _("About the project"),
                  LATTICE_UI_COLOR_ON_SURFACE_V3, error) ||
       !add_label(content,
-                 "Lattice Desktop is an open effort to build a cohesive Linux "
-                 "desktop from focused, reusable components.",
+                 _("Lattice Desktop is an open effort to build a cohesive "
+                   "Linux desktop from focused, reusable components."),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
-                 "The goal is a polished and adaptable daily environment, "
-                 "with libraries that remain useful across different "
-                 "applications.",
+                 _("The goal is a polished and adaptable daily environment, "
+                   "with libraries that remain useful across different "
+                   "applications."),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content, "What guides the project",
+      !add_label(content, _("What guides the project"),
                  LATTICE_UI_COLOR_ON_SURFACE_V3, error) ||
       !add_label(content,
-                 "Wayland-native: build on standard protocols and work "
-                 "across compositors.",
+                 _("Wayland-native: build on standard protocols and work "
+                   "across compositors."),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
-                 "Keyboard-first: make navigation work well without a "
-                 "pointer.",
+                 _("Keyboard-first: make navigation work well without a "
+                   "pointer."),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
-                 "Composable: let applications create their own views and "
-                 "higher-level controls.",
+                 _("Composable: let applications create their own views and "
+                   "higher-level controls."),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content, "A family of focused projects",
+      !add_label(content, _("A family of focused projects"),
                  LATTICE_UI_COLOR_ON_SURFACE_V3, error) ||
       !add_label(content,
-                 "lattice-wayland — display, window, output, and input APIs",
+                 _("lattice-wayland — display, window, output, and input APIs"),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
-                 "lattice-render and lattice-gfx-vulkan — shared drawing "
-                 "contracts and Vulkan rendering",
+                 _("lattice-render and lattice-gfx-vulkan — shared drawing "
+                   "contracts and Vulkan rendering"),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
-                 "lattice-ui and lattice-toolkit — reusable widgets and "
-                 "application lifecycle",
+                 _("lattice-ui and lattice-toolkit — reusable widgets and "
+                   "application lifecycle"),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
-                 "lattice-image — raster image decoding for desktop apps",
+                 _("lattice-image — raster image decoding for desktop apps"),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content, "Lattice Desktop is in active development.",
+      !add_label(content, _("Lattice Desktop is in active development."),
                  LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error))
     return false;
 
+  const char* close_label = _("Close");
   auto* close = lattice_ui_button_create_v1(
-      context_, "Close", 5, 0.0F, close_callback, close_user_data);
+      context_, close_label, length(close_label), 0.0F, close_callback,
+      close_user_data);
   if (!append(content, close, error)) return false;
   if (lattice_ui_context_set_root_v1(context_, scroll) != LATTICE_UI_RESULT_OK) {
     set_error(error, "unable to set the About page as the window content");

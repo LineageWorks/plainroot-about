@@ -1,0 +1,96 @@
+# German translations for lattice-about.
+# Copyright (C) 2026 LatticeDesktop contributors
+# This file is distributed under the same license as lattice-about.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: lattice-about 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-11 01:16+0300\n"
+"PO-Revision-Date: 2026-10-11 01:16+0300\n"
+"Last-Translator: LatticeDesktop contributors\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/about_ui.cpp:102
+msgid "Lattice Desktop"
+msgstr "Lattice Desktop"
+
+#: src/about_ui.cpp:104
+msgid "A Wayland desktop for PraxionLinux."
+msgstr "Ein Wayland-Desktop für PraxionLinux."
+
+#: src/about_ui.cpp:106
+msgid "About the project"
+msgstr "Über das Projekt"
+
+#: src/about_ui.cpp:109
+msgid ""
+"Lattice Desktop is an open effort to build a cohesive Linux desktop from "
+"focused, reusable components."
+msgstr "Lattice Desktop ist ein offenes Vorhaben, einen zusammenhängenden Linux-Desktop aus fokussierten, wiederverwendbaren Komponenten zu entwickeln."
+
+#: src/about_ui.cpp:113
+msgid ""
+"The goal is a polished and adaptable daily environment, with libraries that "
+"remain useful across different applications."
+msgstr "Ziel ist eine ausgereifte und anpassbare Alltagsumgebung mit Bibliotheken, die auch in verschiedenen Anwendungen nützlich bleiben."
+
+#: src/about_ui.cpp:117
+msgid "What guides the project"
+msgstr "Was das Projekt leitet"
+
+#: src/about_ui.cpp:120
+msgid ""
+"Wayland-native: build on standard protocols and work across compositors."
+msgstr "Nativ für Wayland: basiert auf Standardprotokollen und funktioniert mit verschiedenen Compositoren."
+
+#: src/about_ui.cpp:124
+msgid "Keyboard-first: make navigation work well without a pointer."
+msgstr "Tastatur zuerst: Die Navigation soll auch ohne Maus gut funktionieren."
+
+#: src/about_ui.cpp:128
+msgid ""
+"Composable: let applications create their own views and higher-level "
+"controls."
+msgstr "Zusammensetzbar: Anwendungen können eigene Ansichten und höherwertige Steuerelemente erstellen."
+
+#: src/about_ui.cpp:131
+msgid "A family of focused projects"
+msgstr "Eine Familie fokussierter Projekte"
+
+#: src/about_ui.cpp:134
+msgid "lattice-wayland — display, window, output, and input APIs"
+msgstr "lattice-wayland — APIs für Anzeige, Fenster, Ausgaben und Eingaben"
+
+#: src/about_ui.cpp:137
+msgid ""
+"lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan "
+"rendering"
+msgstr "lattice-render und lattice-gfx-vulkan — gemeinsame Zeichenverträge und Vulkan-Rendering"
+
+#: src/about_ui.cpp:141
+msgid ""
+"lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
+msgstr "lattice-ui und lattice-toolkit — wiederverwendbare Widgets und Anwendungslebenszyklus"
+
+#: src/about_ui.cpp:145
+msgid "lattice-image — raster image decoding for desktop apps"
+msgstr "lattice-image — Dekodierung von Rasterbildern für Desktop-Anwendungen"
+
+#: src/about_ui.cpp:147
+msgid "Lattice Desktop is in active development."
+msgstr "Lattice Desktop wird aktiv entwickelt."
+
+#: src/about_ui.cpp:151
+msgid "Close"
+msgstr "Schließen"
+
+#: src/main.cpp:114
+msgid "About Lattice Desktop"
+msgstr "Über Lattice Desktop"

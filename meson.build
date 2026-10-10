@@ -15,6 +15,9 @@ project(
 toolkit_dep = dependency('lattice-toolkit', version: '>= 0.2.0')
 ui_dep = dependency('lattice-ui', version: '>= 0.6.0')
 core_dep = dependency('lattice-core', version: '>= 0.1.0')
+i18n_dep = dependency('lattice-i18n', version: '>= 0.1.0')
+
+subdir('po')
 
 executable(
   'lattice-about',
@@ -23,6 +26,6 @@ executable(
     'src/about_ui.cpp',
   ],
   include_directories: include_directories('src'),
-  dependencies: [toolkit_dep, ui_dep, core_dep],
+  dependencies: [toolkit_dep, ui_dep, core_dep, i18n_dep],
   install: true,
 )

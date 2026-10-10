@@ -1,6 +1,7 @@
 #include "about_ui.hpp"
 
 #include <lattice/core/log.hpp>
+#include <lattice/i18n/i18n.h>
 #include <lattice/toolkit/toolkit.h>
 
 #include <array>
@@ -10,6 +11,8 @@
 #include <string_view>
 
 namespace {
+
+#define _(message) lattice_i18n_gettext_v1("lattice-about", message)
 
 class LoggingLifetime final {
  public:
@@ -70,10 +73,28 @@ int main(int argc, char** argv) {
   LoggingLifetime logging_lifetime;
   log(LATTICE_LOG_LEVEL_INFO, "startup", "starting About Lattice Desktop");
 
+  lattice_i18n_options_v1 i18n_options{};
+  i18n_options.struct_size = sizeof(i18n_options);
+  std::array<char, 512> i18n_error{};
+  const auto i18n_result = lattice_i18n_initialize_v1(
+      &i18n_options, i18n_error.data(), i18n_error.size());
+  if (i18n_result != LATTICE_I18N_RESULT_OK) {
+    log(LATTICE_LOG_LEVEL_ERROR, "i18n", i18n_error.data());
+    return 1;
+  }
+  if (lattice_i18n_bind_domain_v1("lattice-about", nullptr,
+                                  i18n_error.data(), i18n_error.size()) !=
+      LATTICE_I18N_RESULT_OK) {
+    log(LATTICE_LOG_LEVEL_ERROR, "i18n", i18n_error.data());
+    return 1;
+  }
+  const char* language_tag = lattice_i18n_language_tag_v1();
+
   std::string error;
   WindowBinding window_binding;
   lattice::about::AboutUi ui;
-  if (!ui.initialize(font_path, close_window, &window_binding, &error)) {
+  if (!ui.initialize(font_path, language_tag, close_window, &window_binding,
+                     &error)) {
     log(LATTICE_LOG_LEVEL_ERROR, "startup", error);
     return 1;
   }
@@ -90,7 +111,7 @@ int main(int argc, char** argv) {
 
   lattice_toolkit_window_options_v1 window_options{};
   window_options.struct_size = sizeof(window_options);
-  window_options.title = "About Lattice Desktop";
+  window_options.title = _("About Lattice Desktop");
   window_options.app_id = "org.praxion.lattice.about";
   window_options.initial_width = 840;
   window_options.initial_height = 720;

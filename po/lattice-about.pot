@@ -1,0 +1,96 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR LatticeDesktop contributors
+# This file is distributed under the same license as the lattice-about package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: lattice-about\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-11 01:16+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/about_ui.cpp:102
+msgid "Lattice Desktop"
+msgstr ""
+
+#: src/about_ui.cpp:104
+msgid "A Wayland desktop for PraxionLinux."
+msgstr ""
+
+#: src/about_ui.cpp:106
+msgid "About the project"
+msgstr ""
+
+#: src/about_ui.cpp:109
+msgid ""
+"Lattice Desktop is an open effort to build a cohesive Linux desktop from "
+"focused, reusable components."
+msgstr ""
+
+#: src/about_ui.cpp:113
+msgid ""
+"The goal is a polished and adaptable daily environment, with libraries that "
+"remain useful across different applications."
+msgstr ""
+
+#: src/about_ui.cpp:117
+msgid "What guides the project"
+msgstr ""
+
+#: src/about_ui.cpp:120
+msgid ""
+"Wayland-native: build on standard protocols and work across compositors."
+msgstr ""
+
+#: src/about_ui.cpp:124
+msgid "Keyboard-first: make navigation work well without a pointer."
+msgstr ""
+
+#: src/about_ui.cpp:128
+msgid ""
+"Composable: let applications create their own views and higher-level "
+"controls."
+msgstr ""
+
+#: src/about_ui.cpp:131
+msgid "A family of focused projects"
+msgstr ""
+
+#: src/about_ui.cpp:134
+msgid "lattice-wayland — display, window, output, and input APIs"
+msgstr ""
+
+#: src/about_ui.cpp:137
+msgid ""
+"lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan "
+"rendering"
+msgstr ""
+
+#: src/about_ui.cpp:141
+msgid ""
+"lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
+msgstr ""
+
+#: src/about_ui.cpp:145
+msgid "lattice-image — raster image decoding for desktop apps"
+msgstr ""
+
+#: src/about_ui.cpp:147
+msgid "Lattice Desktop is in active development."
+msgstr ""
+
+#: src/about_ui.cpp:151
+msgid "Close"
+msgstr ""
+
+#: src/main.cpp:114
+msgid "About Lattice Desktop"
+msgstr ""
