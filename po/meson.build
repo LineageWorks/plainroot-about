@@ -1,7 +1,7 @@
 i18n = import('i18n')
 i18n.gettext(
   'lattice-about',
-  languages: ['de'],
+  languages: ['ar', 'de'],
   args: [
     '--keyword=_',
     '--keyword=lattice_i18n_ngettext_v1:2,3',

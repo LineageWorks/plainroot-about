@@ -52,7 +52,11 @@ bool AboutUi::initialize(const std::string& font_path,
   options_v1.struct_size = sizeof(options_v1);
   options_v1.font_data = font_data_.data();
   options_v1.font_data_size = font_data_.size();
-  options_v1.text_direction = LATTICE_UI_TEXT_LTR;
+  const std::string_view tag = language_tag == nullptr ? "" : language_tag;
+  const auto separator = tag.find('-');
+  const auto language = tag.substr(0, separator);
+  options_v1.text_direction = language == "ar" ? LATTICE_UI_TEXT_RTL
+                                                : LATTICE_UI_TEXT_LTR;
   options_v1.language = language_tag;
   lattice_ui_context_options_v2 options_v2{};
   options_v2.struct_size = sizeof(options_v2);

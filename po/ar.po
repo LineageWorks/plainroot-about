@@ -1,0 +1,85 @@
+# Arabic translations for lattice-about.
+# Copyright (C) 2026 LatticeDesktop contributors
+# This file is distributed under the same license as lattice-about.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: lattice-about 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-11 01:16+0300\n"
+"PO-Revision-Date: 2026-10-11 01:16+0300\n"
+"Last-Translator: LatticeDesktop contributors\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: src/about_ui.cpp
+msgid "Lattice Desktop"
+msgstr "Lattice Desktop"
+
+#: src/about_ui.cpp
+msgid "A Wayland desktop for PraxionLinux."
+msgstr "بيئة سطح مكتب Wayland لنظام PraxionLinux."
+
+#: src/about_ui.cpp
+msgid "About the project"
+msgstr "حول المشروع"
+
+#: src/about_ui.cpp
+msgid "Lattice Desktop is an open effort to build a cohesive Linux desktop from focused, reusable components."
+msgstr "Lattice Desktop مشروع مفتوح يهدف إلى بناء بيئة سطح مكتب متكاملة لنظام Linux باستخدام مكوّنات متخصصة قابلة لإعادة الاستخدام."
+
+#: src/about_ui.cpp
+msgid "The goal is a polished and adaptable daily environment, with libraries that remain useful across different applications."
+msgstr "هدفنا تقديم بيئة يومية متقنة وقابلة للتكيّف، مع مكتبات تظل مفيدة لمختلف التطبيقات."
+
+#: src/about_ui.cpp
+msgid "What guides the project"
+msgstr "المبادئ التي توجّه المشروع"
+
+#: src/about_ui.cpp
+msgid "Wayland-native: build on standard protocols and work across compositors."
+msgstr "أصيل لـ Wayland: يعتمد على البروتوكولات القياسية ويعمل مع بيئات تركيب النوافذ المختلفة."
+
+#: src/about_ui.cpp
+msgid "Keyboard-first: make navigation work well without a pointer."
+msgstr "لوحة المفاتيح أولاً: يوفّر تنقلاً مريحاً من دون الحاجة إلى مؤشر."
+
+#: src/about_ui.cpp
+msgid "Composable: let applications create their own views and higher-level controls."
+msgstr "قابل للتركيب: يتيح للتطبيقات إنشاء واجهاتها وعناصر التحكم المتقدمة الخاصة بها."
+
+#: src/about_ui.cpp
+msgid "A family of focused projects"
+msgstr "مجموعة من المشاريع المتخصصة"
+
+#: src/about_ui.cpp
+msgid "lattice-wayland — display, window, output, and input APIs"
+msgstr "lattice-wayland — واجهات برمجية للشاشات والنوافذ والمخرجات والإدخال"
+
+#: src/about_ui.cpp
+msgid "lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan rendering"
+msgstr "lattice-render وlattice-gfx-vulkan — واجهات مشتركة للرسم وتصيير باستخدام Vulkan"
+
+#: src/about_ui.cpp
+msgid "lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
+msgstr "lattice-ui وlattice-toolkit — عناصر واجهة قابلة لإعادة الاستخدام وإدارة دورة حياة التطبيقات"
+
+#: src/about_ui.cpp
+msgid "lattice-image — raster image decoding for desktop apps"
+msgstr "lattice-image — فك ترميز الصور النقطية لتطبيقات سطح المكتب"
+
+#: src/about_ui.cpp
+msgid "Lattice Desktop is in active development."
+msgstr "لا يزال Lattice Desktop قيد التطوير."
+
+#: src/about_ui.cpp
+msgid "Close"
+msgstr "إغلاق"
+
+#: src/main.cpp
+msgid "About Lattice Desktop"
+msgstr "حول Lattice Desktop"

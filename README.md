@@ -20,6 +20,11 @@ Run it from a Wayland session with `./builddir/lattice-about`. The app looks
 for DejaVu Sans or Liberation Sans in common system font directories. An
 alternate font can be passed as the first argument.
 
+From the LatticeDesktop workspace, select a locale for the About app with
+`just --set locale ar run-about` or `just --set locale de run-about`. Use
+`just run-about` to follow the session locale. The selector accepts `system`,
+`en`, `de`, or `ar`; Arabic uses right-to-left UI direction.
+
 ## License
 
 Copyright © 2026 Alexei Nasra. This project is licensed under the GNU General Public License, version 3 or any later version. See [LICENSE](LICENSE).
