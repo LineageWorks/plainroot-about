@@ -36,21 +36,31 @@ bool AboutUi::initialize(const std::string& font_path,
     return false;
   }
 
-  lattice_ui_theme_v1 theme{};
+  lattice_ui_theme_v3 theme{};
   theme.struct_size = sizeof(theme);
-  if (lattice_ui_theme_default_v1(LATTICE_UI_THEME_DARK, &theme) !=
+  if (lattice_ui_theme_default_v3(LATTICE_UI_THEME_DARK, &theme) !=
       LATTICE_UI_RESULT_OK) {
     set_error(error, "unable to load the default UI theme");
     return false;
   }
-  lattice_ui_context_options_v1 options{};
-  options.struct_size = sizeof(options);
-  options.theme = &theme;
-  options.font_data = font_data_.data();
-  options.font_data_size = font_data_.size();
-  options.text_direction = LATTICE_UI_TEXT_LTR;
-  options.language = "en-US";
-  context_ = lattice_ui_context_create_v1(&options);
+  lattice_ui_context_options_v1 options_v1{};
+  options_v1.struct_size = sizeof(options_v1);
+  options_v1.font_data = font_data_.data();
+  options_v1.font_data_size = font_data_.size();
+  options_v1.text_direction = LATTICE_UI_TEXT_LTR;
+  options_v1.language = "en-US";
+  lattice_ui_context_options_v2 options_v2{};
+  options_v2.struct_size = sizeof(options_v2);
+  options_v2.base = options_v1;
+  lattice_ui_context_options_v3 options_v3{};
+  options_v3.struct_size = sizeof(options_v3);
+  options_v3.base = options_v2;
+  options_v3.theme = &theme.base;
+  lattice_ui_context_options_v4 options_v4{};
+  options_v4.struct_size = sizeof(options_v4);
+  options_v4.base = options_v3;
+  options_v4.theme = &theme;
+  context_ = lattice_ui_context_create_v4(&options_v4);
   if (context_ == nullptr) {
     set_error(error, "unable to create the About Lattice Desktop UI");
     return false;
@@ -84,53 +94,53 @@ bool AboutUi::build(lattice_ui_button_activated_fn close_callback,
   if (!append(scroll, padding, error) || !append(padding, content, error))
     return false;
 
-  if (!add_label(content, "Lattice Desktop", LATTICE_UI_COLOR_TEXT_PRIMARY,
+  if (!add_label(content, "Lattice Desktop", LATTICE_UI_COLOR_ON_SURFACE_V3,
                  error) ||
       !add_label(content, "A Wayland desktop for PraxionLinux.",
-                 LATTICE_UI_COLOR_ACCENT, error) ||
+                 LATTICE_UI_COLOR_PRIMARY_V3, error) ||
       !add_label(content, "About the project",
-                 LATTICE_UI_COLOR_TEXT_PRIMARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_V3, error) ||
       !add_label(content,
                  "Lattice Desktop is an open effort to build a cohesive Linux "
                  "desktop from focused, reusable components.",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
                  "The goal is a polished and adaptable daily environment, "
                  "with libraries that remain useful across different "
                  "applications.",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content, "What guides the project",
-                 LATTICE_UI_COLOR_TEXT_PRIMARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_V3, error) ||
       !add_label(content,
                  "Wayland-native: build on standard protocols and work "
                  "across compositors.",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
                  "Keyboard-first: make navigation work well without a "
                  "pointer.",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
                  "Composable: let applications create their own views and "
                  "higher-level controls.",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content, "A family of focused projects",
-                 LATTICE_UI_COLOR_TEXT_PRIMARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_V3, error) ||
       !add_label(content,
                  "lattice-wayland — display, window, output, and input APIs",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
                  "lattice-render and lattice-gfx-vulkan — shared drawing "
                  "contracts and Vulkan rendering",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
                  "lattice-ui and lattice-toolkit — reusable widgets and "
                  "application lifecycle",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
                  "lattice-image — raster image decoding for desktop apps",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error) ||
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content, "Lattice Desktop is in active development.",
-                 LATTICE_UI_COLOR_TEXT_SECONDARY, error))
+                 LATTICE_UI_COLOR_ON_SURFACE_VARIANT_V3, error))
     return false;
 
   auto* close = lattice_ui_button_create_v1(
