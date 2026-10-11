@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lattice-about 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-11 01:16+0300\n"
+"POT-Creation-Date: 2026-10-11 18:00+0300\n"
 "PO-Revision-Date: 2026-10-11 01:16+0300\n"
 "Last-Translator: LatticeDesktop contributors\n"
 "Language-Team: Arabic\n"
@@ -14,72 +14,128 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-#: src/about_ui.cpp
+#: src/main.cpp:81
+msgid "Usage: lattice-about [FONT_PATH]"
+msgstr "الاستخدام: lattice-about [FONT_PATH]"
+
+#: src/main.cpp:87
+msgid "lattice-about: no supported system font found; pass FONT_PATH"
+msgstr "lattice-about: لم يُعثر على خط نظام مدعوم؛ حدّد FONT_PATH."
+
+#: src/main.cpp:116
+msgid "About Lattice Desktop"
+msgstr "حول Lattice Desktop"
+
+#: src/about_ui.cpp:56
+#, c-format
+msgid "unable to open UI font: %s"
+msgstr "تعذّر فتح ملف خط الواجهة: %s"
+
+#: src/about_ui.cpp:62
+msgid "the UI font file is empty"
+msgstr "ملف خط الواجهة فارغ."
+
+#: src/about_ui.cpp:70
+msgid "unable to load the default UI theme"
+msgstr "تعذّر تحميل السمة الافتراضية للواجهة."
+
+#: src/about_ui.cpp:96
+msgid "unable to create the About Lattice Desktop UI"
+msgstr "تعذّر إنشاء واجهة «حول Lattice Desktop»."
+
+#: src/about_ui.cpp:107
+msgid "unable to assemble the About page"
+msgstr "تعذّر إنشاء صفحة «حول البرنامج»."
+
+#: src/about_ui.cpp:128
 msgid "Lattice Desktop"
 msgstr "Lattice Desktop"
 
-#: src/about_ui.cpp
+#: src/about_ui.cpp:130
 msgid "A Wayland desktop for PraxionLinux."
 msgstr "بيئة سطح مكتب Wayland لنظام PraxionLinux."
 
-#: src/about_ui.cpp
+#: src/about_ui.cpp:132
 msgid "About the project"
 msgstr "حول المشروع"
 
-#: src/about_ui.cpp
-msgid "Lattice Desktop is an open effort to build a cohesive Linux desktop from focused, reusable components."
-msgstr "Lattice Desktop مشروع مفتوح يهدف إلى بناء بيئة سطح مكتب متكاملة لنظام Linux باستخدام مكوّنات متخصصة قابلة لإعادة الاستخدام."
+#: src/about_ui.cpp:135
+msgid ""
+"Lattice Desktop is an open effort to build a cohesive Linux desktop from "
+"focused, reusable components."
+msgstr ""
+"Lattice Desktop مشروع مفتوح يهدف إلى بناء بيئة سطح مكتب متكاملة لنظام Linux "
+"باستخدام مكوّنات متخصصة قابلة لإعادة الاستخدام."
 
-#: src/about_ui.cpp
-msgid "The goal is a polished and adaptable daily environment, with libraries that remain useful across different applications."
-msgstr "هدفنا تقديم بيئة يومية متقنة وقابلة للتكيّف، مع مكتبات تظل مفيدة لمختلف التطبيقات."
+#: src/about_ui.cpp:139
+msgid ""
+"The goal is a polished and adaptable daily environment, with libraries that "
+"remain useful across different applications."
+msgstr ""
+"هدفنا تقديم بيئة يومية متقنة وقابلة للتكيّف، مع مكتبات تظل مفيدة لمختلف "
+"التطبيقات."
 
-#: src/about_ui.cpp
+#: src/about_ui.cpp:143
 msgid "What guides the project"
 msgstr "المبادئ التي توجّه المشروع"
 
-#: src/about_ui.cpp
-msgid "Wayland-native: build on standard protocols and work across compositors."
-msgstr "أصيل لـ Wayland: يعتمد على البروتوكولات القياسية ويعمل مع بيئات تركيب النوافذ المختلفة."
+#: src/about_ui.cpp:146
+msgid ""
+"Wayland-native: build on standard protocols and work across compositors."
+msgstr ""
+"أصيل لـ Wayland: يعتمد على البروتوكولات القياسية ويعمل مع بيئات تركيب "
+"النوافذ المختلفة."
 
-#: src/about_ui.cpp
+#: src/about_ui.cpp:150
 msgid "Keyboard-first: make navigation work well without a pointer."
 msgstr "لوحة المفاتيح أولاً: يوفّر تنقلاً مريحاً من دون الحاجة إلى مؤشر."
 
-#: src/about_ui.cpp
-msgid "Composable: let applications create their own views and higher-level controls."
-msgstr "قابل للتركيب: يتيح للتطبيقات إنشاء واجهاتها وعناصر التحكم المتقدمة الخاصة بها."
+#: src/about_ui.cpp:154
+msgid ""
+"Composable: let applications create their own views and higher-level "
+"controls."
+msgstr ""
+"قابل للتركيب: يتيح للتطبيقات إنشاء واجهاتها وعناصر التحكم المتقدمة الخاصة "
+"بها."
 
-#: src/about_ui.cpp
+#: src/about_ui.cpp:157
 msgid "A family of focused projects"
 msgstr "مجموعة من المشاريع المتخصصة"
 
-#: src/about_ui.cpp
+#: src/about_ui.cpp:160
 msgid "lattice-wayland — display, window, output, and input APIs"
 msgstr "lattice-wayland — واجهات برمجية للشاشات والنوافذ والمخرجات والإدخال"
 
-#: src/about_ui.cpp
-msgid "lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan rendering"
-msgstr "lattice-render وlattice-gfx-vulkan — واجهات مشتركة للرسم وتصيير باستخدام Vulkan"
+#: src/about_ui.cpp:163
+msgid ""
+"lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan "
+"rendering"
+msgstr ""
+"lattice-render وlattice-gfx-vulkan — واجهات مشتركة للرسم وتصيير باستخدام "
+"Vulkan"
 
-#: src/about_ui.cpp
-msgid "lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
-msgstr "lattice-ui وlattice-toolkit — عناصر واجهة قابلة لإعادة الاستخدام وإدارة دورة حياة التطبيقات"
+#: src/about_ui.cpp:167
+msgid ""
+"lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
+msgstr ""
+"lattice-ui وlattice-toolkit — عناصر واجهة قابلة لإعادة الاستخدام وإدارة دورة "
+"حياة التطبيقات"
 
-#: src/about_ui.cpp
+#: src/about_ui.cpp:171
 msgid "lattice-image — raster image decoding for desktop apps"
 msgstr "lattice-image — فك ترميز الصور النقطية لتطبيقات سطح المكتب"
 
-#: src/about_ui.cpp
+#: src/about_ui.cpp:173
 msgid "Lattice Desktop is in active development."
 msgstr "لا يزال Lattice Desktop قيد التطوير."
 
-#: src/about_ui.cpp
+#: src/about_ui.cpp:177
 msgid "Close"
 msgstr "إغلاق"
 
-#: src/main.cpp
-msgid "About Lattice Desktop"
-msgstr "حول Lattice Desktop"
+#: src/about_ui.cpp:183
+msgid "unable to set the About page as the window content"
+msgstr "تعذّر تعيين صفحة «حول البرنامج» كمحتوى للنافذة."

@@ -2,21 +2,41 @@
 
 #include <lattice/i18n/i18n.h>
 
+#include <cstdio>
+#include <cstddef>
 #include <fstream>
 #include <iterator>
 #include <string_view>
+#include <vector>
 
 namespace lattice::about {
 namespace {
 
 #define _(message) lattice_i18n_gettext_v1("lattice-about", message)
+#define _F(message) lattice_i18n_gettext_v1("lattice-about", message)
 
 uint32_t length(const char* text) {
   return static_cast<uint32_t>(std::string_view(text).size());
 }
 
 void set_error(std::string* error, const char* message) {
-  if (error != nullptr) *error = message;
+  if (error != nullptr) *error = _(message);
+}
+
+void set_error_with_argument(std::string* error, const char* format,
+                             const std::string& argument) {
+  if (error == nullptr) return;
+  const char* localized_format = format;
+  const int formatted_length =
+      std::snprintf(nullptr, 0, localized_format, argument.c_str());
+  if (formatted_length < 0) {
+    *error = localized_format;
+    return;
+  }
+  std::vector<char> buffer(static_cast<std::size_t>(formatted_length) + 1);
+  std::snprintf(buffer.data(), buffer.size(), localized_format,
+                argument.c_str());
+  error->assign(buffer.data(), static_cast<std::size_t>(formatted_length));
 }
 
 }  // namespace
@@ -31,7 +51,9 @@ bool AboutUi::initialize(const std::string& font_path,
                          void* close_user_data, std::string* error) {
   std::ifstream font(font_path, std::ios::binary);
   if (!font) {
-    if (error != nullptr) *error = "unable to open UI font: " + font_path;
+    // TRANSLATORS: %s is the path to a font file.
+    set_error_with_argument(error,
+                            _F("unable to open UI font: %s"), font_path);
     return false;
   }
   font_data_.assign(std::istreambuf_iterator<char>(font),
@@ -53,10 +75,10 @@ bool AboutUi::initialize(const std::string& font_path,
   options_v1.font_data = font_data_.data();
   options_v1.font_data_size = font_data_.size();
   const std::string_view tag = language_tag == nullptr ? "" : language_tag;
-  const auto separator = tag.find('-');
+  const auto separator = tag.find_first_of("-_");
   const auto language = tag.substr(0, separator);
-  options_v1.text_direction = language == "ar" ? LATTICE_UI_TEXT_RTL
-                                                : LATTICE_UI_TEXT_LTR;
+  options_v1.text_direction = language == "ar" || language == "he"
+      ? LATTICE_UI_TEXT_RTL : LATTICE_UI_TEXT_LTR;
   options_v1.language = language_tag;
   lattice_ui_context_options_v2 options_v2{};
   options_v2.struct_size = sizeof(options_v2);

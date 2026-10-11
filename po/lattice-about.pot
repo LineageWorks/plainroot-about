@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: lattice-about\n"
+"Project-Id-Version: lattice-about 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-11 01:16+0300\n"
+"POT-Creation-Date: 2026-10-11 18:00+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,80 +17,113 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/about_ui.cpp:102
+#: src/main.cpp:81
+msgid "Usage: lattice-about [FONT_PATH]"
+msgstr ""
+
+#: src/main.cpp:87
+msgid "lattice-about: no supported system font found; pass FONT_PATH"
+msgstr ""
+
+#: src/main.cpp:116
+msgid "About Lattice Desktop"
+msgstr ""
+
+#: src/about_ui.cpp:56
+#, c-format
+msgid "unable to open UI font: %s"
+msgstr ""
+
+#: src/about_ui.cpp:62
+msgid "the UI font file is empty"
+msgstr ""
+
+#: src/about_ui.cpp:70
+msgid "unable to load the default UI theme"
+msgstr ""
+
+#: src/about_ui.cpp:96
+msgid "unable to create the About Lattice Desktop UI"
+msgstr ""
+
+#: src/about_ui.cpp:107
+msgid "unable to assemble the About page"
+msgstr ""
+
+#: src/about_ui.cpp:128
 msgid "Lattice Desktop"
 msgstr ""
 
-#: src/about_ui.cpp:104
+#: src/about_ui.cpp:130
 msgid "A Wayland desktop for PraxionLinux."
 msgstr ""
 
-#: src/about_ui.cpp:106
+#: src/about_ui.cpp:132
 msgid "About the project"
 msgstr ""
 
-#: src/about_ui.cpp:109
+#: src/about_ui.cpp:135
 msgid ""
 "Lattice Desktop is an open effort to build a cohesive Linux desktop from "
 "focused, reusable components."
 msgstr ""
 
-#: src/about_ui.cpp:113
+#: src/about_ui.cpp:139
 msgid ""
 "The goal is a polished and adaptable daily environment, with libraries that "
 "remain useful across different applications."
 msgstr ""
 
-#: src/about_ui.cpp:117
+#: src/about_ui.cpp:143
 msgid "What guides the project"
 msgstr ""
 
-#: src/about_ui.cpp:120
+#: src/about_ui.cpp:146
 msgid ""
 "Wayland-native: build on standard protocols and work across compositors."
 msgstr ""
 
-#: src/about_ui.cpp:124
+#: src/about_ui.cpp:150
 msgid "Keyboard-first: make navigation work well without a pointer."
 msgstr ""
 
-#: src/about_ui.cpp:128
+#: src/about_ui.cpp:154
 msgid ""
 "Composable: let applications create their own views and higher-level "
 "controls."
 msgstr ""
 
-#: src/about_ui.cpp:131
+#: src/about_ui.cpp:157
 msgid "A family of focused projects"
 msgstr ""
 
-#: src/about_ui.cpp:134
+#: src/about_ui.cpp:160
 msgid "lattice-wayland — display, window, output, and input APIs"
 msgstr ""
 
-#: src/about_ui.cpp:137
+#: src/about_ui.cpp:163
 msgid ""
 "lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan "
 "rendering"
 msgstr ""
 
-#: src/about_ui.cpp:141
+#: src/about_ui.cpp:167
 msgid ""
 "lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
 msgstr ""
 
-#: src/about_ui.cpp:145
+#: src/about_ui.cpp:171
 msgid "lattice-image — raster image decoding for desktop apps"
 msgstr ""
 
-#: src/about_ui.cpp:147
+#: src/about_ui.cpp:173
 msgid "Lattice Desktop is in active development."
 msgstr ""
 
-#: src/about_ui.cpp:151
+#: src/about_ui.cpp:177
 msgid "Close"
 msgstr ""
 
-#: src/main.cpp:114
-msgid "About Lattice Desktop"
+#: src/about_ui.cpp:183
+msgid "unable to set the About page as the window content"
 msgstr ""

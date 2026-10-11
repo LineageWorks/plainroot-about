@@ -21,9 +21,10 @@ for DejaVu Sans or Liberation Sans in common system font directories. An
 alternate font can be passed as the first argument.
 
 From the LatticeDesktop workspace, select a locale for the About app with
-`just --set locale ar run-about` or `just --set locale de run-about`. Use
-`just run-about` to follow the session locale. The selector accepts `system`,
-`en`, `de`, or `ar`; Arabic uses right-to-left UI direction.
+`just --set locale ru run-about`. Use `just run-about` to follow the session
+locale. The selector accepts `system`, `en`, `de`, `ru`, `ar`, or `he`.
+Arabic and Hebrew select right-to-left UI direction. Mixed-direction layout
+with Latin project names still needs end-to-end visual verification.
 
 ## License
 

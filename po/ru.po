@@ -1,0 +1,145 @@
+# Russian translations for lattice-about.
+# Copyright (C) 2026 LatticeDesktop contributors
+# This file is distributed under the same license as lattice-about.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: lattice-about 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-11 18:00+0300\n"
+"PO-Revision-Date: 2026-10-11 17:54+0300\n"
+"Last-Translator: LatticeDesktop contributors\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/main.cpp:81
+msgid "Usage: lattice-about [FONT_PATH]"
+msgstr "Использование: lattice-about [FONT_PATH]"
+
+#: src/main.cpp:87
+msgid "lattice-about: no supported system font found; pass FONT_PATH"
+msgstr ""
+"lattice-about: не найден поддерживаемый системный шрифт; укажите FONT_PATH."
+
+#: src/main.cpp:116
+msgid "About Lattice Desktop"
+msgstr "О Lattice Desktop"
+
+#: src/about_ui.cpp:56
+#, c-format
+msgid "unable to open UI font: %s"
+msgstr "Не удалось открыть файл шрифта интерфейса: %s"
+
+#: src/about_ui.cpp:62
+msgid "the UI font file is empty"
+msgstr "Файл шрифта интерфейса пуст."
+
+#: src/about_ui.cpp:70
+msgid "unable to load the default UI theme"
+msgstr "Не удалось загрузить стандартную тему интерфейса."
+
+#: src/about_ui.cpp:96
+msgid "unable to create the About Lattice Desktop UI"
+msgstr "Не удалось создать интерфейс приложения «О Lattice Desktop»."
+
+#: src/about_ui.cpp:107
+msgid "unable to assemble the About page"
+msgstr "Не удалось собрать страницу «О программе»."
+
+#: src/about_ui.cpp:128
+msgid "Lattice Desktop"
+msgstr "Lattice Desktop"
+
+#: src/about_ui.cpp:130
+msgid "A Wayland desktop for PraxionLinux."
+msgstr "Рабочее окружение Wayland для PraxionLinux."
+
+#: src/about_ui.cpp:132
+msgid "About the project"
+msgstr "О проекте"
+
+#: src/about_ui.cpp:135
+msgid ""
+"Lattice Desktop is an open effort to build a cohesive Linux desktop from "
+"focused, reusable components."
+msgstr ""
+"Lattice Desktop — открытый проект по созданию целостной среды рабочего стола "
+"Linux из специализированных компонентов, пригодных для повторного "
+"использования."
+
+#: src/about_ui.cpp:139
+msgid ""
+"The goal is a polished and adaptable daily environment, with libraries that "
+"remain useful across different applications."
+msgstr ""
+"Цель — создать удобную и гибко настраиваемую среду для повседневной работы и "
+"библиотеки, полезные в разных приложениях."
+
+#: src/about_ui.cpp:143
+msgid "What guides the project"
+msgstr "Принципы проекта"
+
+#: src/about_ui.cpp:146
+msgid ""
+"Wayland-native: build on standard protocols and work across compositors."
+msgstr ""
+"Нативная поддержка Wayland: использование стандартных протоколов и "
+"совместимость с разными композиторами."
+
+#: src/about_ui.cpp:150
+msgid "Keyboard-first: make navigation work well without a pointer."
+msgstr "Сначала клавиатура: удобная навигация без указателя."
+
+#: src/about_ui.cpp:154
+msgid ""
+"Composable: let applications create their own views and higher-level "
+"controls."
+msgstr ""
+"Композиционность: приложения могут создавать собственные представления и "
+"элементы управления более высокого уровня."
+
+#: src/about_ui.cpp:157
+msgid "A family of focused projects"
+msgstr "Набор специализированных проектов"
+
+#: src/about_ui.cpp:160
+msgid "lattice-wayland — display, window, output, and input APIs"
+msgstr "lattice-wayland — API для дисплеев, окон, выходных устройств и ввода"
+
+#: src/about_ui.cpp:163
+msgid ""
+"lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan "
+"rendering"
+msgstr ""
+"lattice-render и lattice-gfx-vulkan — общие интерфейсы рисования и рендеринг "
+"с помощью Vulkan"
+
+#: src/about_ui.cpp:167
+msgid ""
+"lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
+msgstr ""
+"lattice-ui и lattice-toolkit — повторно используемые виджеты и управление "
+"жизненным циклом приложений"
+
+#: src/about_ui.cpp:171
+msgid "lattice-image — raster image decoding for desktop apps"
+msgstr ""
+"lattice-image — декодирование растровых изображений для приложений рабочего "
+"стола"
+
+#: src/about_ui.cpp:173
+msgid "Lattice Desktop is in active development."
+msgstr "Lattice Desktop активно разрабатывается."
+
+#: src/about_ui.cpp:177
+msgid "Close"
+msgstr "Закрыть"
+
+#: src/about_ui.cpp:183
+msgid "unable to set the About page as the window content"
+msgstr "Не удалось установить страницу «О программе» как содержимое окна."

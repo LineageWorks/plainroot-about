@@ -49,19 +49,6 @@ void log(lattice_log_level_v1 level, std::string_view component,
 }  // namespace
 
 int main(int argc, char** argv) {
-  if (argc > 2 || (argc == 2 &&
-                   (std::string_view(argv[1]) == "--help" ||
-                    std::string_view(argv[1]) == "-h"))) {
-    std::puts("Usage: lattice-about [FONT_PATH]");
-    return argc > 2 ? 2 : 0;
-  }
-  const std::string font_path = argc == 2 ? argv[1] : default_font_path();
-  if (font_path.empty()) {
-    std::fprintf(stderr,
-                 "lattice-about: no supported system font found; pass FONT_PATH\n");
-    return 1;
-  }
-
   std::string logging_error;
   if (lattice::core::logging::configure(
           {"lattice-about", LATTICE_LOG_LEVEL_INFO}, &logging_error) !=
@@ -71,7 +58,6 @@ int main(int argc, char** argv) {
     return 1;
   }
   LoggingLifetime logging_lifetime;
-  log(LATTICE_LOG_LEVEL_INFO, "startup", "starting About Lattice Desktop");
 
   lattice_i18n_options_v1 i18n_options{};
   i18n_options.struct_size = sizeof(i18n_options);
@@ -88,6 +74,22 @@ int main(int argc, char** argv) {
     log(LATTICE_LOG_LEVEL_ERROR, "i18n", i18n_error.data());
     return 1;
   }
+
+  if (argc > 2 || (argc == 2 &&
+                   (std::string_view(argv[1]) == "--help" ||
+                    std::string_view(argv[1]) == "-h"))) {
+    std::puts(_("Usage: lattice-about [FONT_PATH]"));
+    return argc > 2 ? 2 : 0;
+  }
+  const std::string font_path = argc == 2 ? argv[1] : default_font_path();
+  if (font_path.empty()) {
+    std::fprintf(stderr, "%s\n",
+                 _("lattice-about: no supported system font found; pass "
+                   "FONT_PATH"));
+    return 1;
+  }
+
+  log(LATTICE_LOG_LEVEL_INFO, "startup", "starting About Lattice Desktop");
   const char* language_tag = lattice_i18n_language_tag_v1();
 
   std::string error;
