@@ -29,3 +29,5 @@ executable(
   dependencies: [toolkit_dep, ui_dep, core_dep, i18n_dep],
   install: true,
 )
+
+subdir('tests')
