@@ -1,12 +1,12 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR LatticeDesktop contributors
-# This file is distributed under the same license as the lattice-about package.
+# Copyright (C) YEAR PlainrootDE contributors
+# This file is distributed under the same license as the plainroot-about package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: lattice-about 0.1.0\n"
+"Project-Id-Version: plainroot-about 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-11 18:00+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -18,15 +18,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: src/main.cpp:81
-msgid "Usage: lattice-about [FONT_PATH]"
+msgid "Usage: plainroot-about [FONT_PATH]"
 msgstr ""
 
 #: src/main.cpp:87
-msgid "lattice-about: no supported system font found; pass FONT_PATH"
+msgid "plainroot-about: no supported system font found; pass FONT_PATH"
 msgstr ""
 
 #: src/main.cpp:116
-msgid "About Lattice Desktop"
+msgid "About PlainrootDE"
 msgstr ""
 
 #: src/about_ui.cpp:56
@@ -43,7 +43,7 @@ msgid "unable to load the default UI theme"
 msgstr ""
 
 #: src/about_ui.cpp:96
-msgid "unable to create the About Lattice Desktop UI"
+msgid "unable to create the About PlainrootDE UI"
 msgstr ""
 
 #: src/about_ui.cpp:107
@@ -51,11 +51,11 @@ msgid "unable to assemble the About page"
 msgstr ""
 
 #: src/about_ui.cpp:128
-msgid "Lattice Desktop"
+msgid "PlainrootDE"
 msgstr ""
 
 #: src/about_ui.cpp:130
-msgid "A Wayland desktop for PraxionLinux."
+msgid "A Wayland desktop for PlainrootOS."
 msgstr ""
 
 #: src/about_ui.cpp:132
@@ -64,7 +64,7 @@ msgstr ""
 
 #: src/about_ui.cpp:135
 msgid ""
-"Lattice Desktop is an open effort to build a cohesive Linux desktop from "
+"PlainrootDE is an open effort to build a cohesive Linux desktop from "
 "focused, reusable components."
 msgstr ""
 
@@ -98,26 +98,26 @@ msgid "A family of focused projects"
 msgstr ""
 
 #: src/about_ui.cpp:160
-msgid "lattice-wayland — display, window, output, and input APIs"
+msgid "plainroot-wayland — display, window, output, and input APIs"
 msgstr ""
 
 #: src/about_ui.cpp:163
 msgid ""
-"lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan "
+"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and Vulkan "
 "rendering"
 msgstr ""
 
 #: src/about_ui.cpp:167
 msgid ""
-"lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
+"plainroot-ui and plainroot-toolkit — reusable widgets and application lifecycle"
 msgstr ""
 
 #: src/about_ui.cpp:171
-msgid "lattice-image — raster image decoding for desktop apps"
+msgid "plainroot-image — raster image decoding for desktop apps"
 msgstr ""
 
 #: src/about_ui.cpp:173
-msgid "Lattice Desktop is in active development."
+msgid "PlainrootDE is in active development."
 msgstr ""
 
 #: src/about_ui.cpp:177

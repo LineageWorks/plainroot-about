@@ -63,7 +63,7 @@ def main() -> None:
             f"expected {sorted(required)}"
         )
 
-    source = message_counts(msgfmt, po_dir / "lattice-about.pot")
+    source = message_counts(msgfmt, po_dir / "plainroot-about.pot")
     source_total = sum(source.values())
     if source_total == 0:
         fail("the POT catalog contains no messages")

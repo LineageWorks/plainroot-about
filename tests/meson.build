@@ -12,7 +12,7 @@ test(
 )
 
 i18n_catalog_test = executable(
-  'lattice-about-i18n-tests',
+  'plainroot-about-i18n-tests',
   'i18n_catalog_test.cpp',
   dependencies: i18n_dep,
 )

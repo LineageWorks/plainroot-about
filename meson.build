@@ -1,5 +1,5 @@
 project(
-  'lattice-about',
+  'plainroot-about',
   'cpp',
   version: '0.1.0',
   license: 'GPL-3.0-or-later',
@@ -12,15 +12,15 @@ project(
   ],
 )
 
-toolkit_dep = dependency('lattice-toolkit', version: '>= 0.2.0')
-ui_dep = dependency('lattice-ui', version: '>= 0.6.0')
-core_dep = dependency('lattice-core', version: '>= 0.1.0')
-i18n_dep = dependency('lattice-i18n', version: '>= 0.1.0')
+toolkit_dep = dependency('plainroot-toolkit', version: '>= 0.2.0')
+ui_dep = dependency('plainroot-ui', version: '>= 0.6.0')
+core_dep = dependency('plainroot-core', version: '>= 0.1.0')
+i18n_dep = dependency('plainroot-i18n', version: '>= 0.1.0')
 
 subdir('po')
 
 executable(
-  'lattice-about',
+  'plainroot-about',
   [
     'src/main.cpp',
     'src/about_ui.cpp',

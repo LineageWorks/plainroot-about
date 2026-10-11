@@ -1,14 +1,14 @@
-# Hebrew translations for lattice-about.
-# Copyright (C) 2026 LatticeDesktop contributors
-# This file is distributed under the same license as lattice-about.
+# Hebrew translations for plainroot-about.
+# Copyright (C) 2026 PlainrootDE contributors
+# This file is distributed under the same license as plainroot-about.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: lattice-about 0.1.0\n"
+"Project-Id-Version: plainroot-about 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-11 18:00+0300\n"
 "PO-Revision-Date: 2026-10-11 17:54+0300\n"
-"Last-Translator: LatticeDesktop contributors\n"
+"Last-Translator: PlainrootDE contributors\n"
 "Language-Team: Hebrew\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
@@ -18,16 +18,16 @@ msgstr ""
 "2 : 3);\n"
 
 #: src/main.cpp:81
-msgid "Usage: lattice-about [FONT_PATH]"
-msgstr "שימוש: lattice-about [FONT_PATH]"
+msgid "Usage: plainroot-about [FONT_PATH]"
+msgstr "שימוש: plainroot-about [FONT_PATH]"
 
 #: src/main.cpp:87
-msgid "lattice-about: no supported system font found; pass FONT_PATH"
-msgstr "lattice-about: לא נמצא גופן מערכת נתמך; יש לציין את FONT_PATH."
+msgid "plainroot-about: no supported system font found; pass FONT_PATH"
+msgstr "plainroot-about: לא נמצא גופן מערכת נתמך; יש לציין את FONT_PATH."
 
 #: src/main.cpp:116
-msgid "About Lattice Desktop"
-msgstr "על Lattice Desktop"
+msgid "About PlainrootDE"
+msgstr "על PlainrootDE"
 
 #: src/about_ui.cpp:56
 #, c-format
@@ -43,20 +43,20 @@ msgid "unable to load the default UI theme"
 msgstr "לא ניתן לטעון את ערכת הנושא המוגדרת כברירת מחדל."
 
 #: src/about_ui.cpp:96
-msgid "unable to create the About Lattice Desktop UI"
-msgstr "לא ניתן ליצור את ממשק «על Lattice Desktop»."
+msgid "unable to create the About PlainrootDE UI"
+msgstr "לא ניתן ליצור את ממשק «על PlainrootDE»."
 
 #: src/about_ui.cpp:107
 msgid "unable to assemble the About page"
 msgstr "לא ניתן להרכיב את דף «על אודות»."
 
 #: src/about_ui.cpp:128
-msgid "Lattice Desktop"
-msgstr "Lattice Desktop"
+msgid "PlainrootDE"
+msgstr "PlainrootDE"
 
 #: src/about_ui.cpp:130
-msgid "A Wayland desktop for PraxionLinux."
-msgstr "סביבת שולחן עבודה מבוססת Wayland עבור PraxionLinux."
+msgid "A Wayland desktop for PlainrootOS."
+msgstr "סביבת שולחן עבודה מבוססת Wayland עבור PlainrootOS."
 
 #: src/about_ui.cpp:132
 msgid "About the project"
@@ -64,10 +64,10 @@ msgstr "על הפרויקט"
 
 #: src/about_ui.cpp:135
 msgid ""
-"Lattice Desktop is an open effort to build a cohesive Linux desktop from "
+"PlainrootDE is an open effort to build a cohesive Linux desktop from "
 "focused, reusable components."
 msgstr ""
-"Lattice Desktop הוא מיזם פתוח לבניית סביבת שולחן עבודה אחידה ל-Linux, "
+"PlainrootDE הוא מיזם פתוח לבניית סביבת שולחן עבודה אחידה ל-Linux, "
 "המבוססת על רכיבים ייעודיים הניתנים לשימוש חוזר."
 
 #: src/about_ui.cpp:139
@@ -104,30 +104,30 @@ msgid "A family of focused projects"
 msgstr "אוסף פרויקטים ממוקדים"
 
 #: src/about_ui.cpp:160
-msgid "lattice-wayland — display, window, output, and input APIs"
-msgstr "lattice-wayland — ממשקי API לצגים, חלונות, יציאות תצוגה וקלט"
+msgid "plainroot-wayland — display, window, output, and input APIs"
+msgstr "plainroot-wayland — ממשקי API לצגים, חלונות, יציאות תצוגה וקלט"
 
 #: src/about_ui.cpp:163
 msgid ""
-"lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan "
+"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and Vulkan "
 "rendering"
 msgstr ""
-"lattice-render ו-lattice-gfx-vulkan — ממשקי ציור משותפים ורינדור באמצעות "
+"plainroot-render ו-plainroot-gfx-vulkan — ממשקי ציור משותפים ורינדור באמצעות "
 "Vulkan"
 
 #: src/about_ui.cpp:167
 msgid ""
-"lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
+"plainroot-ui and plainroot-toolkit — reusable widgets and application lifecycle"
 msgstr ""
-"lattice-ui ו-lattice-toolkit — רכיבי ממשק לשימוש חוזר וניהול מחזור חיי היישום"
+"plainroot-ui ו-plainroot-toolkit — רכיבי ממשק לשימוש חוזר וניהול מחזור חיי היישום"
 
 #: src/about_ui.cpp:171
-msgid "lattice-image — raster image decoding for desktop apps"
-msgstr "lattice-image — פענוח תמונות רסטר ליישומי שולחן עבודה"
+msgid "plainroot-image — raster image decoding for desktop apps"
+msgstr "plainroot-image — פענוח תמונות רסטר ליישומי שולחן עבודה"
 
 #: src/about_ui.cpp:173
-msgid "Lattice Desktop is in active development."
-msgstr "Lattice Desktop נמצא בפיתוח פעיל."
+msgid "PlainrootDE is in active development."
+msgstr "PlainrootDE נמצא בפיתוח פעיל."
 
 #: src/about_ui.cpp:177
 msgid "Close"

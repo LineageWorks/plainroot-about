@@ -1,14 +1,14 @@
-# Russian translations for lattice-about.
-# Copyright (C) 2026 LatticeDesktop contributors
-# This file is distributed under the same license as lattice-about.
+# Russian translations for plainroot-about.
+# Copyright (C) 2026 PlainrootDE contributors
+# This file is distributed under the same license as plainroot-about.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: lattice-about 0.1.0\n"
+"Project-Id-Version: plainroot-about 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-11 18:00+0300\n"
 "PO-Revision-Date: 2026-10-11 17:54+0300\n"
-"Last-Translator: LatticeDesktop contributors\n"
+"Last-Translator: PlainrootDE contributors\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -18,17 +18,17 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 #: src/main.cpp:81
-msgid "Usage: lattice-about [FONT_PATH]"
-msgstr "Использование: lattice-about [FONT_PATH]"
+msgid "Usage: plainroot-about [FONT_PATH]"
+msgstr "Использование: plainroot-about [FONT_PATH]"
 
 #: src/main.cpp:87
-msgid "lattice-about: no supported system font found; pass FONT_PATH"
+msgid "plainroot-about: no supported system font found; pass FONT_PATH"
 msgstr ""
-"lattice-about: не найден поддерживаемый системный шрифт; укажите FONT_PATH."
+"plainroot-about: не найден поддерживаемый системный шрифт; укажите FONT_PATH."
 
 #: src/main.cpp:116
-msgid "About Lattice Desktop"
-msgstr "О Lattice Desktop"
+msgid "About PlainrootDE"
+msgstr "О PlainrootDE"
 
 #: src/about_ui.cpp:56
 #, c-format
@@ -44,20 +44,20 @@ msgid "unable to load the default UI theme"
 msgstr "Не удалось загрузить стандартную тему интерфейса."
 
 #: src/about_ui.cpp:96
-msgid "unable to create the About Lattice Desktop UI"
-msgstr "Не удалось создать интерфейс приложения «О Lattice Desktop»."
+msgid "unable to create the About PlainrootDE UI"
+msgstr "Не удалось создать интерфейс приложения «О PlainrootDE»."
 
 #: src/about_ui.cpp:107
 msgid "unable to assemble the About page"
 msgstr "Не удалось собрать страницу «О программе»."
 
 #: src/about_ui.cpp:128
-msgid "Lattice Desktop"
-msgstr "Lattice Desktop"
+msgid "PlainrootDE"
+msgstr "PlainrootDE"
 
 #: src/about_ui.cpp:130
-msgid "A Wayland desktop for PraxionLinux."
-msgstr "Рабочее окружение Wayland для PraxionLinux."
+msgid "A Wayland desktop for PlainrootOS."
+msgstr "Рабочее окружение Wayland для PlainrootOS."
 
 #: src/about_ui.cpp:132
 msgid "About the project"
@@ -65,10 +65,10 @@ msgstr "О проекте"
 
 #: src/about_ui.cpp:135
 msgid ""
-"Lattice Desktop is an open effort to build a cohesive Linux desktop from "
+"PlainrootDE is an open effort to build a cohesive Linux desktop from "
 "focused, reusable components."
 msgstr ""
-"Lattice Desktop — открытый проект по созданию целостной среды рабочего стола "
+"PlainrootDE — открытый проект по созданию целостной среды рабочего стола "
 "Linux из специализированных компонентов, пригодных для повторного "
 "использования."
 
@@ -108,33 +108,33 @@ msgid "A family of focused projects"
 msgstr "Набор специализированных проектов"
 
 #: src/about_ui.cpp:160
-msgid "lattice-wayland — display, window, output, and input APIs"
-msgstr "lattice-wayland — API для дисплеев, окон, выходных устройств и ввода"
+msgid "plainroot-wayland — display, window, output, and input APIs"
+msgstr "plainroot-wayland — API для дисплеев, окон, выходных устройств и ввода"
 
 #: src/about_ui.cpp:163
 msgid ""
-"lattice-render and lattice-gfx-vulkan — shared drawing contracts and Vulkan "
+"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and Vulkan "
 "rendering"
 msgstr ""
-"lattice-render и lattice-gfx-vulkan — общие интерфейсы рисования и рендеринг "
+"plainroot-render и plainroot-gfx-vulkan — общие интерфейсы рисования и рендеринг "
 "с помощью Vulkan"
 
 #: src/about_ui.cpp:167
 msgid ""
-"lattice-ui and lattice-toolkit — reusable widgets and application lifecycle"
+"plainroot-ui and plainroot-toolkit — reusable widgets and application lifecycle"
 msgstr ""
-"lattice-ui и lattice-toolkit — повторно используемые виджеты и управление "
+"plainroot-ui и plainroot-toolkit — повторно используемые виджеты и управление "
 "жизненным циклом приложений"
 
 #: src/about_ui.cpp:171
-msgid "lattice-image — raster image decoding for desktop apps"
+msgid "plainroot-image — raster image decoding for desktop apps"
 msgstr ""
-"lattice-image — декодирование растровых изображений для приложений рабочего "
+"plainroot-image — декодирование растровых изображений для приложений рабочего "
 "стола"
 
 #: src/about_ui.cpp:173
-msgid "Lattice Desktop is in active development."
-msgstr "Lattice Desktop активно разрабатывается."
+msgid "PlainrootDE is in active development."
+msgstr "PlainrootDE активно разрабатывается."
 
 #: src/about_ui.cpp:177
 msgid "Close"
