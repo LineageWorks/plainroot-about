@@ -4,16 +4,12 @@
 
 #include <cstdio>
 #include <cstddef>
-#include <fstream>
-#include <iterator>
 #include <string_view>
-#include <vector>
 
 namespace plainroot::about {
 namespace {
 
 #define _(message) plainroot_i18n_gettext_v1("plainroot-about", message)
-#define _F(message) plainroot_i18n_gettext_v1("plainroot-about", message)
 
 uint32_t length(const char* text) {
   return static_cast<uint32_t>(std::string_view(text).size());
@@ -21,22 +17,6 @@ uint32_t length(const char* text) {
 
 void set_error(std::string* error, const char* message) {
   if (error != nullptr) *error = _(message);
-}
-
-void set_error_with_argument(std::string* error, const char* format,
-                             const std::string& argument) {
-  if (error == nullptr) return;
-  const char* localized_format = format;
-  const int formatted_length =
-      std::snprintf(nullptr, 0, localized_format, argument.c_str());
-  if (formatted_length < 0) {
-    *error = localized_format;
-    return;
-  }
-  std::vector<char> buffer(static_cast<std::size_t>(formatted_length) + 1);
-  std::snprintf(buffer.data(), buffer.size(), localized_format,
-                argument.c_str());
-  error->assign(buffer.data(), static_cast<std::size_t>(formatted_length));
 }
 
 }  // namespace
@@ -67,24 +47,9 @@ bool AboutUi::reset_theme() noexcept {
          PLAINROOT_UI_RESULT_OK;
 }
 
-bool AboutUi::initialize(const std::string& font_path,
-                         const char* language_tag,
+bool AboutUi::initialize(const char* language_tag,
                          plainroot_ui_button_activated_fn close_callback,
                          void* close_user_data, std::string* error) {
-  std::ifstream font(font_path, std::ios::binary);
-  if (!font) {
-    // TRANSLATORS: %s is the path to a font file.
-    set_error_with_argument(error,
-                            _F("unable to open UI font: %s"), font_path);
-    return false;
-  }
-  font_data_.assign(std::istreambuf_iterator<char>(font),
-                    std::istreambuf_iterator<char>());
-  if (font_data_.empty()) {
-    set_error(error, "the UI font file is empty");
-    return false;
-  }
-
   plainroot_ui_theme_v3 theme{};
   theme.struct_size = sizeof(theme);
   if (plainroot_ui_theme_default_v3(PLAINROOT_UI_THEME_DARK, &theme) !=
@@ -94,8 +59,8 @@ bool AboutUi::initialize(const std::string& font_path,
   }
   plainroot_ui_context_options_v1 options_v1{};
   options_v1.struct_size = sizeof(options_v1);
-  options_v1.font_data = font_data_.data();
-  options_v1.font_data_size = font_data_.size();
+  options_v1.font_data = nullptr;
+  options_v1.font_data_size = 0;
   options_v1.text_direction =
       plainroot_i18n_get_layout_direction_for_tag_v1(language_tag) ==
               PLAINROOT_I18N_LAYOUT_DIRECTION_RTL
@@ -113,7 +78,20 @@ bool AboutUi::initialize(const std::string& font_path,
   options_v4.struct_size = sizeof(options_v4);
   options_v4.base = options_v3;
   options_v4.theme = &theme;
-  context_ = plainroot_ui_context_create_v4(&options_v4);
+  plainroot_toolkit_font_resolver_options_v1 font_options{};
+  font_options.struct_size = sizeof(font_options);
+  font_options.language = language_tag;
+  auto* fonts = plainroot_toolkit_font_set_create_v1(&font_options);
+  if (fonts == nullptr) {
+    set_error(error, "unable to resolve system fonts for the active language");
+    return false;
+  }
+  plainroot_ui_context_options_v5 options_v5{};
+  options_v5.struct_size = sizeof(options_v5);
+  options_v5.base = options_v4;
+  context_ = plainroot_toolkit_ui_context_create_with_fonts_v1(fonts,
+                                                                &options_v5);
+  plainroot_toolkit_font_set_destroy(fonts);
   if (context_ == nullptr) {
     set_error(error, "unable to create the About PlainrootDE UI");
     return false;

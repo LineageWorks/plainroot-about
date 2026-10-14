@@ -127,18 +127,6 @@ void close_window(void* data, plainroot_ui_widget*) {
     (void)plainroot_toolkit_window_request_close(binding->window);
 }
 
-std::string default_font_path() {
-  constexpr std::array candidates{
-      "/usr/share/fonts/TTF/DejaVuSans.ttf",
-      "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-      "/usr/share/fonts/DejaVuSans.ttf",
-      "/usr/share/fonts/liberation/LiberationSans-Regular.ttf",
-  };
-  for (const char* path : candidates)
-    if (std::filesystem::is_regular_file(path)) return path;
-  return {};
-}
-
 void log(plainroot_log_level_v1 level, std::string_view component,
          std::string_view message) {
   (void)plainroot::core::logging::write(level, component, message);
@@ -173,18 +161,14 @@ int main(int argc, char** argv) {
     return 1;
   }
 
-  if (argc > 2 || (argc == 2 &&
-                   (std::string_view(argv[1]) == "--help" ||
-                    std::string_view(argv[1]) == "-h"))) {
-    std::puts(_("Usage: plainroot-about [FONT_PATH]"));
-    return argc > 2 ? 2 : 0;
+  if (argc == 2 && (std::string_view(argv[1]) == "--help" ||
+                    std::string_view(argv[1]) == "-h")) {
+    std::puts(_("Usage: plainroot-about"));
+    return 0;
   }
-  const std::string font_path = argc == 2 ? argv[1] : default_font_path();
-  if (font_path.empty()) {
-    std::fprintf(stderr, "%s\n",
-                 _("plainroot-about: no supported system font found; pass "
-                   "FONT_PATH"));
-    return 1;
+  if (argc > 1) {
+    std::fprintf(stderr, "%s\n", _("Usage: plainroot-about"));
+    return 2;
   }
 
   log(PLAINROOT_LOG_LEVEL_INFO, "startup", "starting About PlainrootDE");
@@ -193,7 +177,7 @@ int main(int argc, char** argv) {
   std::string error;
   WindowBinding window_binding;
   plainroot::about::AboutUi ui;
-  if (!ui.initialize(font_path, language_tag, close_window, &window_binding,
+  if (!ui.initialize(language_tag, close_window, &window_binding,
                      &error)) {
     log(PLAINROOT_LOG_LEVEL_ERROR, "startup", error);
     return 1;

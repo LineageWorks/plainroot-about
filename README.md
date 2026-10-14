@@ -16,9 +16,9 @@ meson setup builddir --prefix=/usr \
 meson compile -C builddir
 ```
 
-Run it from a Wayland session with `./builddir/plainroot-about`. The app looks
-for DejaVu Sans or Liberation Sans in common system font directories. An
-alternate font can be passed as the first argument.
+Run it from a Wayland session with `./builddir/plainroot-about`. The toolkit
+resolves an ordered set of installed system fonts using the active language,
+then the renderer falls back by script when a face lacks glyph coverage.
 
 From the PlainrootDE workspace, select a locale for the About app with
 `just --set locale ru run-about`. Use `just run-about` to follow the session

@@ -18,26 +18,17 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: src/main.cpp:81
-msgid "Usage: plainroot-about [FONT_PATH]"
+msgid "Usage: plainroot-about"
 msgstr ""
 
 #: src/main.cpp:87
-msgid "plainroot-about: no supported system font found; pass FONT_PATH"
-msgstr ""
-
 #: src/main.cpp:116
 msgid "About PlainrootDE"
 msgstr ""
 
 #: src/about_ui.cpp:56
 #, c-format
-msgid "unable to open UI font: %s"
-msgstr ""
-
 #: src/about_ui.cpp:62
-msgid "the UI font file is empty"
-msgstr ""
-
 #: src/about_ui.cpp:70
 msgid "unable to load the default UI theme"
 msgstr ""
