@@ -47,7 +47,8 @@ bool AboutUi::reset_theme() noexcept {
          PLAINROOT_UI_RESULT_OK;
 }
 
-bool AboutUi::initialize(const char* language_tag,
+bool AboutUi::initialize(const std::string& font_path,
+                         const char* language_tag,
                          plainroot_ui_button_activated_fn close_callback,
                          void* close_user_data, std::string* error) {
   plainroot_ui_theme_v3 theme{};
@@ -81,6 +82,7 @@ bool AboutUi::initialize(const char* language_tag,
   plainroot_toolkit_font_resolver_options_v1 font_options{};
   font_options.struct_size = sizeof(font_options);
   font_options.language = language_tag;
+  font_options.font_file_utf8 = font_path.empty() ? nullptr : font_path.c_str();
   auto* fonts = plainroot_toolkit_font_set_create_v1(&font_options);
   if (fonts == nullptr) {
     set_error(error, "unable to resolve system fonts for the active language");

@@ -18,8 +18,8 @@ msgstr ""
 "2 : 3);\n"
 
 #: src/main.cpp:81
-msgid "Usage: plainroot-about"
-msgstr "שימוש: plainroot-about"
+msgid "Usage: plainroot-about [FONT_PATH]"
+msgstr "שימוש: plainroot-about [FONT_PATH]"
 
 #: src/main.cpp:87
 msgid "plainroot-about: no supported system font found; pass FONT_PATH"

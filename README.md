@@ -18,7 +18,9 @@ meson compile -C builddir
 
 Run it from a Wayland session with `./builddir/plainroot-about`. The toolkit
 resolves an ordered set of installed system fonts using the active language,
-then the renderer falls back by script when a face lacks glyph coverage.
+then the renderer falls back by script when a face lacks glyph coverage. An
+alternate font file can be passed as the first argument; system fonts remain
+available for fallback.
 
 From the PlainrootDE workspace, select a locale for the About app with
 `just --set locale ru run-about`. Use `just run-about` to follow the session

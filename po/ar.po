@@ -18,8 +18,8 @@ msgstr ""
 "&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
 #: src/main.cpp:81
-msgid "Usage: plainroot-about"
-msgstr "الاستخدام: plainroot-about"
+msgid "Usage: plainroot-about [FONT_PATH]"
+msgstr "الاستخدام: plainroot-about [FONT_PATH]"
 
 #: src/main.cpp:87
 msgid "plainroot-about: no supported system font found; pass FONT_PATH"

@@ -16,7 +16,7 @@ class AboutUi final {
   AboutUi(const AboutUi&) = delete;
   AboutUi& operator=(const AboutUi&) = delete;
 
-  bool initialize(const char* language_tag,
+  bool initialize(const std::string& font_path, const char* language_tag,
                   plainroot_ui_button_activated_fn close_callback,
                   void* close_user_data, std::string* error);
   bool apply_theme_bundle(std::string_view json_utf8) noexcept;

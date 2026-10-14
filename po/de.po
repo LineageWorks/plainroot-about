@@ -18,8 +18,8 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: src/main.cpp:81
-msgid "Usage: plainroot-about"
-msgstr "Verwendung: plainroot-about"
+msgid "Usage: plainroot-about [FONT_PATH]"
+msgstr "Verwendung: plainroot-about [FONT_PATH]"
 
 #: src/main.cpp:87
 msgid "plainroot-about: no supported system font found; pass FONT_PATH"

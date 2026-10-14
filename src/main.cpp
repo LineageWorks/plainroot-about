@@ -163,13 +163,14 @@ int main(int argc, char** argv) {
 
   if (argc == 2 && (std::string_view(argv[1]) == "--help" ||
                     std::string_view(argv[1]) == "-h")) {
-    std::puts(_("Usage: plainroot-about"));
+    std::puts(_("Usage: plainroot-about [FONT_PATH]"));
     return 0;
   }
-  if (argc > 1) {
-    std::fprintf(stderr, "%s\n", _("Usage: plainroot-about"));
+  if (argc > 2) {
+    std::fprintf(stderr, "%s\n", _("Usage: plainroot-about [FONT_PATH]"));
     return 2;
   }
+  const std::string font_path = argc == 2 ? argv[1] : "";
 
   log(PLAINROOT_LOG_LEVEL_INFO, "startup", "starting About PlainrootDE");
   const char* language_tag = plainroot_i18n_language_tag_v1();
@@ -177,7 +178,7 @@ int main(int argc, char** argv) {
   std::string error;
   WindowBinding window_binding;
   plainroot::about::AboutUi ui;
-  if (!ui.initialize(language_tag, close_window, &window_binding,
+  if (!ui.initialize(font_path, language_tag, close_window, &window_binding,
                      &error)) {
     log(PLAINROOT_LOG_LEVEL_ERROR, "startup", error);
     return 1;
