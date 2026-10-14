@@ -74,11 +74,11 @@ bool AboutUi::initialize(const std::string& font_path,
   options_v1.struct_size = sizeof(options_v1);
   options_v1.font_data = font_data_.data();
   options_v1.font_data_size = font_data_.size();
-  const std::string_view tag = language_tag == nullptr ? "" : language_tag;
-  const auto separator = tag.find_first_of("-_");
-  const auto language = tag.substr(0, separator);
-  options_v1.text_direction = language == "ar" || language == "he"
-      ? PLAINROOT_UI_TEXT_RTL : PLAINROOT_UI_TEXT_LTR;
+  options_v1.text_direction =
+      plainroot_i18n_get_layout_direction_for_tag_v1(language_tag) ==
+              PLAINROOT_I18N_LAYOUT_DIRECTION_RTL
+          ? PLAINROOT_UI_TEXT_RTL
+          : PLAINROOT_UI_TEXT_LTR;
   options_v1.language = language_tag;
   plainroot_ui_context_options_v2 options_v2{};
   options_v2.struct_size = sizeof(options_v2);
