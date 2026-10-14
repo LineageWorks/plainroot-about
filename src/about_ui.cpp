@@ -45,6 +45,28 @@ AboutUi::~AboutUi() {
   if (context_ != nullptr) plainroot_ui_context_destroy(context_);
 }
 
+bool AboutUi::apply_theme_bundle(std::string_view json_utf8) noexcept {
+  if (context_ == nullptr || json_utf8.empty()) return false;
+  plainroot_ui_theme_v3 theme{};
+  theme.struct_size = sizeof(theme);
+  if (plainroot_ui_theme_parse_json_v1(json_utf8.data(), json_utf8.size(),
+                                       &theme) != PLAINROOT_UI_RESULT_OK)
+    return false;
+  return plainroot_ui_context_set_theme_v3(context_, &theme) ==
+         PLAINROOT_UI_RESULT_OK;
+}
+
+bool AboutUi::reset_theme() noexcept {
+  if (context_ == nullptr) return false;
+  plainroot_ui_theme_v3 theme{};
+  theme.struct_size = sizeof(theme);
+  if (plainroot_ui_theme_default_v3(PLAINROOT_UI_THEME_DARK, &theme) !=
+      PLAINROOT_UI_RESULT_OK)
+    return false;
+  return plainroot_ui_context_set_theme_v3(context_, &theme) ==
+         PLAINROOT_UI_RESULT_OK;
+}
+
 bool AboutUi::initialize(const std::string& font_path,
                          const char* language_tag,
                          plainroot_ui_button_activated_fn close_callback,
