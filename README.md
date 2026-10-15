@@ -23,8 +23,9 @@ alternate font file can be passed as the first argument; system fonts remain
 available for fallback.
 
 From the PlainrootDE workspace, select a locale for the About app with
-`just --set locale ru run-about`. Use `just run-about` to follow the session
-locale. The selector accepts `system`, `en`, `de`, `ru`, `ar`, or `he`.
+`just --set locale ru run-about`. `just run-about` defaults to English; use
+`just --set locale system run-about` to follow the session locale. The selector
+accepts `system`, `en`, `de`, `ru`, `ar`, or `he`.
 Arabic and Hebrew select right-to-left UI direction. Mixed-direction layout
 with Latin project names still needs end-to-end visual verification.
 The app reads the active generated theme from `plainroot-settingsd` at startup
