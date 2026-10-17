@@ -22,6 +22,7 @@ void set_error(std::string* error, const char* message) {
 }  // namespace
 
 AboutUi::~AboutUi() {
+  if (app_bar_ != nullptr) plainroot_toolkit_app_bar_destroy(app_bar_);
   if (context_ != nullptr) plainroot_ui_context_destroy(context_);
 }
 
@@ -119,17 +120,30 @@ bool AboutUi::add_label(plainroot_ui_widget* parent, const char* text,
 
 bool AboutUi::build(plainroot_ui_button_activated_fn close_callback,
                     void* close_user_data, std::string* error) {
+  const char* title = _("About PlainrootDE");
+  plainroot_toolkit_app_bar_options_v1 app_bar_options{};
+  app_bar_options.struct_size = sizeof(app_bar_options);
+  app_bar_options.title_utf8 = title;
+  app_bar_options.title_length = length(title);
+  if (plainroot_toolkit_app_bar_create_v1(context_, &app_bar_options,
+                                           &app_bar_) !=
+      PLAINROOT_TOOLKIT_RESULT_OK) {
+    set_error(error, "unable to assemble the About page");
+    return false;
+  }
+  auto* screen = plainroot_ui_box_create_v1(
+      context_, PLAINROOT_UI_AXIS_VERTICAL, 0.0F, 1.0F);
   auto* scroll = plainroot_ui_scroll_area_create_v1(context_, 0.0F, 0.0F, 1.0F);
   auto* padding =
       plainroot_ui_padding_create_v1(context_, 30.0F, 28.0F, 30.0F, 28.0F, 1.0F);
   auto* content = plainroot_ui_box_create_v1(
       context_, PLAINROOT_UI_AXIS_VERTICAL, 14.0F, 1.0F);
-  if (!append(scroll, padding, error) || !append(padding, content, error))
+  if (!append(screen, plainroot_toolkit_app_bar_get_widget_v1(app_bar_), error) ||
+      !append(screen, scroll, error) || !append(scroll, padding, error) ||
+      !append(padding, content, error))
     return false;
 
-  if (!add_label(content, _("PlainrootDE"), PLAINROOT_UI_COLOR_ON_SURFACE_V3,
-                 error) ||
-      !add_label(content, _("A Wayland desktop for PlainrootOS."),
+  if (!add_label(content, _("A Wayland desktop for PlainrootOS."),
                  PLAINROOT_UI_COLOR_PRIMARY_V3, error) ||
       !add_label(content, _("About the project"),
                  PLAINROOT_UI_COLOR_ON_SURFACE_V3, error) ||
@@ -181,7 +195,7 @@ bool AboutUi::build(plainroot_ui_button_activated_fn close_callback,
       context_, close_label, length(close_label), 0.0F, close_callback,
       close_user_data);
   if (!append(content, close, error)) return false;
-  if (plainroot_ui_context_set_root_v1(context_, scroll) != PLAINROOT_UI_RESULT_OK) {
+  if (plainroot_ui_context_set_root_v1(context_, screen) != PLAINROOT_UI_RESULT_OK) {
     set_error(error, "unable to set the About page as the window content");
     return false;
   }

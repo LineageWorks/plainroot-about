@@ -32,6 +32,7 @@ class AboutUi final {
                  uint32_t color_role, std::string* error);
 
   plainroot_ui_context* context_ = nullptr;
+  plainroot_toolkit_app_bar* app_bar_ = nullptr;
 };
 
 }  // namespace plainroot::about
