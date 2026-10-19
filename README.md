@@ -28,9 +28,9 @@ From the PlainrootDE workspace, select a locale for the About app with
 accepts `system`, `en`, `de`, `ru`, `ar`, or `he`.
 Arabic and Hebrew select right-to-left UI direction. Mixed-direction layout
 with Latin project names still needs end-to-end visual verification.
-The app reads the active generated theme from `plainroot-settingsd` at startup
-and applies later theme changes while it is open. If no generated theme is
-selected or its bundle cannot be read, the built-in dark theme remains active.
+The app follows the selected generated theme through `plainroot-toolkit`,
+including startup selection and later `ActiveTheme` and `ColorScheme` changes.
+If settings are unavailable, its built-in theme remains active.
 
 ## License
 
