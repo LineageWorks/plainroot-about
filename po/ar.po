@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plainroot-about 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-11 18:00+0300\n"
+"POT-Creation-Date: 2026-10-20 20:09+0300\n"
 "PO-Revision-Date: 2026-10-11 01:16+0300\n"
 "Last-Translator: PlainrootDE contributors\n"
 "Language-Team: Arabic\n"
@@ -17,52 +17,39 @@ msgstr ""
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
-#: src/main.cpp:81
+#: src/main.cpp:70 src/main.cpp:74
 msgid "Usage: plainroot-about [FONT_PATH]"
 msgstr "الاستخدام: plainroot-about [FONT_PATH]"
 
-#: src/main.cpp:87
-msgid "plainroot-about: no supported system font found; pass FONT_PATH"
-msgstr "plainroot-about: لم يُعثر على خط نظام مدعوم؛ حدّد FONT_PATH."
-
-#: src/main.cpp:116
+#: src/main.cpp:103 src/about_ui.cpp:101
 msgid "About PlainrootDE"
 msgstr "حول PlainrootDE"
 
-#: src/about_ui.cpp:56
-#, c-format
-msgid "unable to open UI font: %s"
-msgstr "تعذّر فتح ملف خط الواجهة: %s"
-
-#: src/about_ui.cpp:62
-msgid "the UI font file is empty"
-msgstr "ملف خط الواجهة فارغ."
-
-#: src/about_ui.cpp:70
+#: src/about_ui.cpp:37
 msgid "unable to load the default UI theme"
 msgstr "تعذّر تحميل السمة الافتراضية للواجهة."
 
-#: src/about_ui.cpp:96
+#: src/about_ui.cpp:67
+msgid "unable to resolve system fonts for the active language"
+msgstr "تعذّر العثور على خطوط النظام المناسبة للغة الحالية."
+
+#: src/about_ui.cpp:77
 msgid "unable to create the About PlainrootDE UI"
 msgstr "تعذّر إنشاء واجهة «حول PlainrootDE»."
 
-#: src/about_ui.cpp:107
+#: src/about_ui.cpp:88 src/about_ui.cpp:109
 msgid "unable to assemble the About page"
 msgstr "تعذّر إنشاء صفحة «حول البرنامج»."
 
-#: src/about_ui.cpp:128
-msgid "PlainrootDE"
-msgstr "PlainrootDE"
-
-#: src/about_ui.cpp:130
+#: src/about_ui.cpp:124
 msgid "A Wayland desktop for PlainrootOS."
 msgstr "بيئة سطح مكتب Wayland لنظام PlainrootOS."
 
-#: src/about_ui.cpp:132
+#: src/about_ui.cpp:126
 msgid "About the project"
 msgstr "حول المشروع"
 
-#: src/about_ui.cpp:135
+#: src/about_ui.cpp:129
 msgid ""
 "PlainrootDE is an open effort to build a cohesive Linux desktop from "
 "focused, reusable components."
@@ -70,7 +57,7 @@ msgstr ""
 "PlainrootDE مشروع مفتوح يهدف إلى بناء بيئة سطح مكتب متكاملة لنظام Linux "
 "باستخدام مكوّنات متخصصة قابلة لإعادة الاستخدام."
 
-#: src/about_ui.cpp:139
+#: src/about_ui.cpp:133
 msgid ""
 "The goal is a polished and adaptable daily environment, with libraries that "
 "remain useful across different applications."
@@ -78,22 +65,22 @@ msgstr ""
 "هدفنا تقديم بيئة يومية متقنة وقابلة للتكيّف، مع مكتبات تظل مفيدة لمختلف "
 "التطبيقات."
 
-#: src/about_ui.cpp:143
+#: src/about_ui.cpp:137
 msgid "What guides the project"
 msgstr "المبادئ التي توجّه المشروع"
 
-#: src/about_ui.cpp:146
+#: src/about_ui.cpp:140
 msgid ""
 "Wayland-native: build on standard protocols and work across compositors."
 msgstr ""
 "أصيل لـ Wayland: يعتمد على البروتوكولات القياسية ويعمل مع بيئات تركيب "
 "النوافذ المختلفة."
 
-#: src/about_ui.cpp:150
+#: src/about_ui.cpp:144
 msgid "Keyboard-first: make navigation work well without a pointer."
 msgstr "لوحة المفاتيح أولاً: يوفّر تنقلاً مريحاً من دون الحاجة إلى مؤشر."
 
-#: src/about_ui.cpp:154
+#: src/about_ui.cpp:148
 msgid ""
 "Composable: let applications create their own views and higher-level "
 "controls."
@@ -101,41 +88,55 @@ msgstr ""
 "قابل للتركيب: يتيح للتطبيقات إنشاء واجهاتها وعناصر التحكم المتقدمة الخاصة "
 "بها."
 
-#: src/about_ui.cpp:157
+#: src/about_ui.cpp:151
 msgid "A family of focused projects"
 msgstr "مجموعة من المشاريع المتخصصة"
 
-#: src/about_ui.cpp:160
+#: src/about_ui.cpp:154
 msgid "plainroot-wayland — display, window, output, and input APIs"
 msgstr "plainroot-wayland — واجهات برمجية للشاشات والنوافذ والمخرجات والإدخال"
 
-#: src/about_ui.cpp:163
+#: src/about_ui.cpp:157
 msgid ""
-"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and Vulkan "
-"rendering"
+"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and "
+"Vulkan rendering"
 msgstr ""
 "plainroot-render وplainroot-gfx-vulkan — واجهات مشتركة للرسم وتصيير باستخدام "
 "Vulkan"
 
-#: src/about_ui.cpp:167
+#: src/about_ui.cpp:161
 msgid ""
-"plainroot-ui and plainroot-toolkit — reusable widgets and application lifecycle"
+"plainroot-ui and plainroot-toolkit — reusable widgets and application "
+"lifecycle"
 msgstr ""
-"plainroot-ui وplainroot-toolkit — عناصر واجهة قابلة لإعادة الاستخدام وإدارة دورة "
-"حياة التطبيقات"
+"plainroot-ui وplainroot-toolkit — عناصر واجهة قابلة لإعادة الاستخدام وإدارة "
+"دورة حياة التطبيقات"
 
-#: src/about_ui.cpp:171
+#: src/about_ui.cpp:165
 msgid "plainroot-image — raster image decoding for desktop apps"
 msgstr "plainroot-image — فك ترميز الصور النقطية لتطبيقات سطح المكتب"
 
-#: src/about_ui.cpp:173
+#: src/about_ui.cpp:167
 msgid "PlainrootDE is in active development."
 msgstr "لا يزال PlainrootDE قيد التطوير."
 
-#: src/about_ui.cpp:177
+#: src/about_ui.cpp:171
 msgid "Close"
 msgstr "إغلاق"
 
-#: src/about_ui.cpp:183
+#: src/about_ui.cpp:177
 msgid "unable to set the About page as the window content"
 msgstr "تعذّر تعيين صفحة «حول البرنامج» كمحتوى للنافذة."
+
+#~ msgid "plainroot-about: no supported system font found; pass FONT_PATH"
+#~ msgstr "plainroot-about: لم يُعثر على خط نظام مدعوم؛ حدّد FONT_PATH."
+
+#, c-format
+#~ msgid "unable to open UI font: %s"
+#~ msgstr "تعذّر فتح ملف خط الواجهة: %s"
+
+#~ msgid "the UI font file is empty"
+#~ msgstr "ملف خط الواجهة فارغ."
+
+#~ msgid "PlainrootDE"
+#~ msgstr "PlainrootDE"

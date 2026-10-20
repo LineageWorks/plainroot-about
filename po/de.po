@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plainroot-about 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-11 18:00+0300\n"
+"POT-Creation-Date: 2026-10-20 20:09+0300\n"
 "PO-Revision-Date: 2026-10-11 01:16+0300\n"
 "Last-Translator: PlainrootDE contributors\n"
 "Language-Team: German\n"
@@ -17,63 +17,47 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/main.cpp:81
+#: src/main.cpp:70 src/main.cpp:74
 msgid "Usage: plainroot-about [FONT_PATH]"
 msgstr "Verwendung: plainroot-about [FONT_PATH]"
 
-#: src/main.cpp:87
-msgid "plainroot-about: no supported system font found; pass FONT_PATH"
-msgstr ""
-"plainroot-about: Keine unterstützte Systemschrift gefunden; geben Sie "
-"FONT_PATH an."
-
-#: src/main.cpp:116
+#: src/main.cpp:103 src/about_ui.cpp:101
 msgid "About PlainrootDE"
 msgstr "Über PlainrootDE"
 
-#: src/about_ui.cpp:56
-#, c-format
-msgid "unable to open UI font: %s"
-msgstr "UI-Schriftdatei kann nicht geöffnet werden: %s"
-
-#: src/about_ui.cpp:62
-msgid "the UI font file is empty"
-msgstr "Die Schriftdatei der Benutzeroberfläche ist leer."
-
-#: src/about_ui.cpp:70
+#: src/about_ui.cpp:37
 msgid "unable to load the default UI theme"
 msgstr "Das Standarddesign der Benutzeroberfläche kann nicht geladen werden."
 
-#: src/about_ui.cpp:96
-msgid "unable to create the About PlainrootDE UI"
-msgstr ""
-"Die Benutzeroberfläche „Über PlainrootDE“ kann nicht erstellt werden."
+#: src/about_ui.cpp:67
+msgid "unable to resolve system fonts for the active language"
+msgstr "Die passenden Systemschriften für die aktive Sprache konnten nicht ermittelt werden."
 
-#: src/about_ui.cpp:107
+#: src/about_ui.cpp:77
+msgid "unable to create the About PlainrootDE UI"
+msgstr "Die Benutzeroberfläche „Über PlainrootDE“ kann nicht erstellt werden."
+
+#: src/about_ui.cpp:88 src/about_ui.cpp:109
 msgid "unable to assemble the About page"
 msgstr "Die Informationsseite kann nicht zusammengesetzt werden."
 
-#: src/about_ui.cpp:128
-msgid "PlainrootDE"
-msgstr "PlainrootDE"
-
-#: src/about_ui.cpp:130
+#: src/about_ui.cpp:124
 msgid "A Wayland desktop for PlainrootOS."
 msgstr "Ein Wayland-Desktop für PlainrootOS."
 
-#: src/about_ui.cpp:132
+#: src/about_ui.cpp:126
 msgid "About the project"
 msgstr "Über das Projekt"
 
-#: src/about_ui.cpp:135
+#: src/about_ui.cpp:129
 msgid ""
 "PlainrootDE is an open effort to build a cohesive Linux desktop from "
 "focused, reusable components."
 msgstr ""
-"PlainrootDE ist ein offenes Vorhaben, einen zusammenhängenden Linux-"
-"Desktop aus fokussierten, wiederverwendbaren Komponenten zu entwickeln."
+"PlainrootDE ist ein offenes Vorhaben, einen zusammenhängenden Linux-Desktop "
+"aus fokussierten, wiederverwendbaren Komponenten zu entwickeln."
 
-#: src/about_ui.cpp:139
+#: src/about_ui.cpp:133
 msgid ""
 "The goal is a polished and adaptable daily environment, with libraries that "
 "remain useful across different applications."
@@ -81,22 +65,22 @@ msgstr ""
 "Ziel ist eine ausgereifte und anpassbare Alltagsumgebung mit Bibliotheken, "
 "die auch in verschiedenen Anwendungen nützlich bleiben."
 
-#: src/about_ui.cpp:143
+#: src/about_ui.cpp:137
 msgid "What guides the project"
 msgstr "Was das Projekt leitet"
 
-#: src/about_ui.cpp:146
+#: src/about_ui.cpp:140
 msgid ""
 "Wayland-native: build on standard protocols and work across compositors."
 msgstr ""
 "Nativ für Wayland: basiert auf Standardprotokollen und funktioniert mit "
 "verschiedenen Compositoren."
 
-#: src/about_ui.cpp:150
+#: src/about_ui.cpp:144
 msgid "Keyboard-first: make navigation work well without a pointer."
 msgstr "Tastatur zuerst: Die Navigation soll auch ohne Maus gut funktionieren."
 
-#: src/about_ui.cpp:154
+#: src/about_ui.cpp:148
 msgid ""
 "Composable: let applications create their own views and higher-level "
 "controls."
@@ -104,41 +88,58 @@ msgstr ""
 "Zusammensetzbar: Anwendungen können eigene Ansichten und höherwertige "
 "Steuerelemente erstellen."
 
-#: src/about_ui.cpp:157
+#: src/about_ui.cpp:151
 msgid "A family of focused projects"
 msgstr "Eine Familie fokussierter Projekte"
 
-#: src/about_ui.cpp:160
+#: src/about_ui.cpp:154
 msgid "plainroot-wayland — display, window, output, and input APIs"
 msgstr "plainroot-wayland — APIs für Anzeige, Fenster, Ausgaben und Eingaben"
 
-#: src/about_ui.cpp:163
+#: src/about_ui.cpp:157
 msgid ""
-"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and Vulkan "
-"rendering"
+"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and "
+"Vulkan rendering"
 msgstr ""
 "plainroot-render und plainroot-gfx-vulkan — gemeinsame Zeichenverträge und "
 "Vulkan-Rendering"
 
-#: src/about_ui.cpp:167
+#: src/about_ui.cpp:161
 msgid ""
-"plainroot-ui and plainroot-toolkit — reusable widgets and application lifecycle"
+"plainroot-ui and plainroot-toolkit — reusable widgets and application "
+"lifecycle"
 msgstr ""
 "plainroot-ui und plainroot-toolkit — wiederverwendbare Widgets und "
 "Anwendungslebenszyklus"
 
-#: src/about_ui.cpp:171
+#: src/about_ui.cpp:165
 msgid "plainroot-image — raster image decoding for desktop apps"
-msgstr "plainroot-image — Dekodierung von Rasterbildern für Desktop-Anwendungen"
+msgstr ""
+"plainroot-image — Dekodierung von Rasterbildern für Desktop-Anwendungen"
 
-#: src/about_ui.cpp:173
+#: src/about_ui.cpp:167
 msgid "PlainrootDE is in active development."
 msgstr "PlainrootDE wird aktiv entwickelt."
 
-#: src/about_ui.cpp:177
+#: src/about_ui.cpp:171
 msgid "Close"
 msgstr "Schließen"
 
-#: src/about_ui.cpp:183
+#: src/about_ui.cpp:177
 msgid "unable to set the About page as the window content"
 msgstr "Die Informationsseite kann nicht als Fensterinhalt festgelegt werden."
+
+#~ msgid "plainroot-about: no supported system font found; pass FONT_PATH"
+#~ msgstr ""
+#~ "plainroot-about: Keine unterstützte Systemschrift gefunden; geben Sie "
+#~ "FONT_PATH an."
+
+#, c-format
+#~ msgid "unable to open UI font: %s"
+#~ msgstr "UI-Schriftdatei kann nicht geöffnet werden: %s"
+
+#~ msgid "the UI font file is empty"
+#~ msgstr "Die Schriftdatei der Benutzeroberfläche ist leer."
+
+#~ msgid "PlainrootDE"
+#~ msgstr "PlainrootDE"

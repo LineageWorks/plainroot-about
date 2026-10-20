@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plainroot-about 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-11 18:00+0300\n"
+"POT-Creation-Date: 2026-10-20 20:09+0300\n"
 "PO-Revision-Date: 2026-10-11 17:54+0300\n"
 "Last-Translator: PlainrootDE contributors\n"
 "Language-Team: Hebrew\n"
@@ -17,60 +17,47 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n==2 ? 1 : n!=0 && n%10==0 ? "
 "2 : 3);\n"
 
-#: src/main.cpp:81
+#: src/main.cpp:70 src/main.cpp:74
 msgid "Usage: plainroot-about [FONT_PATH]"
 msgstr "שימוש: plainroot-about [FONT_PATH]"
 
-#: src/main.cpp:87
-msgid "plainroot-about: no supported system font found; pass FONT_PATH"
-msgstr "plainroot-about: לא נמצא גופן מערכת נתמך; יש לציין את FONT_PATH."
-
-#: src/main.cpp:116
+#: src/main.cpp:103 src/about_ui.cpp:101
 msgid "About PlainrootDE"
 msgstr "על PlainrootDE"
 
-#: src/about_ui.cpp:56
-#, c-format
-msgid "unable to open UI font: %s"
-msgstr "לא ניתן לפתוח את קובץ גופן הממשק: %s"
-
-#: src/about_ui.cpp:62
-msgid "the UI font file is empty"
-msgstr "קובץ גופן הממשק ריק."
-
-#: src/about_ui.cpp:70
+#: src/about_ui.cpp:37
 msgid "unable to load the default UI theme"
 msgstr "לא ניתן לטעון את ערכת הנושא המוגדרת כברירת מחדל."
 
-#: src/about_ui.cpp:96
+#: src/about_ui.cpp:67
+msgid "unable to resolve system fonts for the active language"
+msgstr "לא ניתן לאתר את גופני המערכת המתאימים לשפה הפעילה."
+
+#: src/about_ui.cpp:77
 msgid "unable to create the About PlainrootDE UI"
 msgstr "לא ניתן ליצור את ממשק «על PlainrootDE»."
 
-#: src/about_ui.cpp:107
+#: src/about_ui.cpp:88 src/about_ui.cpp:109
 msgid "unable to assemble the About page"
 msgstr "לא ניתן להרכיב את דף «על אודות»."
 
-#: src/about_ui.cpp:128
-msgid "PlainrootDE"
-msgstr "PlainrootDE"
-
-#: src/about_ui.cpp:130
+#: src/about_ui.cpp:124
 msgid "A Wayland desktop for PlainrootOS."
 msgstr "סביבת שולחן עבודה מבוססת Wayland עבור PlainrootOS."
 
-#: src/about_ui.cpp:132
+#: src/about_ui.cpp:126
 msgid "About the project"
 msgstr "על הפרויקט"
 
-#: src/about_ui.cpp:135
+#: src/about_ui.cpp:129
 msgid ""
 "PlainrootDE is an open effort to build a cohesive Linux desktop from "
 "focused, reusable components."
 msgstr ""
-"PlainrootDE הוא מיזם פתוח לבניית סביבת שולחן עבודה אחידה ל-Linux, "
-"המבוססת על רכיבים ייעודיים הניתנים לשימוש חוזר."
+"PlainrootDE הוא מיזם פתוח לבניית סביבת שולחן עבודה אחידה ל-Linux, המבוססת על "
+"רכיבים ייעודיים הניתנים לשימוש חוזר."
 
-#: src/about_ui.cpp:139
+#: src/about_ui.cpp:133
 msgid ""
 "The goal is a polished and adaptable daily environment, with libraries that "
 "remain useful across different applications."
@@ -78,61 +65,76 @@ msgstr ""
 "המטרה היא ליצור סביבת עבודה יומיומית מלוטשת וגמישה, עם ספריות שנותרות "
 "שימושיות במגוון יישומים."
 
-#: src/about_ui.cpp:143
+#: src/about_ui.cpp:137
 msgid "What guides the project"
 msgstr "העקרונות המנחים את הפרויקט"
 
-#: src/about_ui.cpp:146
+#: src/about_ui.cpp:140
 msgid ""
 "Wayland-native: build on standard protocols and work across compositors."
 msgstr ""
 "מותאם ל-Wayland: מבוסס על פרוטוקולים סטנדרטיים ופועל עם קומפוזיטורים שונים."
 
-#: src/about_ui.cpp:150
+#: src/about_ui.cpp:144
 msgid "Keyboard-first: make navigation work well without a pointer."
 msgstr "מקלדת תחילה: ניווט נוח גם ללא עכבר."
 
-#: src/about_ui.cpp:154
+#: src/about_ui.cpp:148
 msgid ""
 "Composable: let applications create their own views and higher-level "
 "controls."
 msgstr ""
 "ניתן להרכבה: יישומים יכולים ליצור תצוגות משלהם ורכיבי בקרה ברמה גבוהה יותר."
 
-#: src/about_ui.cpp:157
+#: src/about_ui.cpp:151
 msgid "A family of focused projects"
 msgstr "אוסף פרויקטים ממוקדים"
 
-#: src/about_ui.cpp:160
+#: src/about_ui.cpp:154
 msgid "plainroot-wayland — display, window, output, and input APIs"
 msgstr "plainroot-wayland — ממשקי API לצגים, חלונות, יציאות תצוגה וקלט"
 
-#: src/about_ui.cpp:163
+#: src/about_ui.cpp:157
 msgid ""
-"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and Vulkan "
-"rendering"
+"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and "
+"Vulkan rendering"
 msgstr ""
 "plainroot-render ו-plainroot-gfx-vulkan — ממשקי ציור משותפים ורינדור באמצעות "
 "Vulkan"
 
-#: src/about_ui.cpp:167
+#: src/about_ui.cpp:161
 msgid ""
-"plainroot-ui and plainroot-toolkit — reusable widgets and application lifecycle"
+"plainroot-ui and plainroot-toolkit — reusable widgets and application "
+"lifecycle"
 msgstr ""
-"plainroot-ui ו-plainroot-toolkit — רכיבי ממשק לשימוש חוזר וניהול מחזור חיי היישום"
+"plainroot-ui ו-plainroot-toolkit — רכיבי ממשק לשימוש חוזר וניהול מחזור חיי "
+"היישום"
 
-#: src/about_ui.cpp:171
+#: src/about_ui.cpp:165
 msgid "plainroot-image — raster image decoding for desktop apps"
 msgstr "plainroot-image — פענוח תמונות רסטר ליישומי שולחן עבודה"
 
-#: src/about_ui.cpp:173
+#: src/about_ui.cpp:167
 msgid "PlainrootDE is in active development."
 msgstr "PlainrootDE נמצא בפיתוח פעיל."
 
-#: src/about_ui.cpp:177
+#: src/about_ui.cpp:171
 msgid "Close"
 msgstr "סגירה"
 
-#: src/about_ui.cpp:183
+#: src/about_ui.cpp:177
 msgid "unable to set the About page as the window content"
 msgstr "לא ניתן להגדיר את דף «על אודות» כתוכן החלון."
+
+#~ msgid "plainroot-about: no supported system font found; pass FONT_PATH"
+#~ msgstr "plainroot-about: לא נמצא גופן מערכת נתמך; יש לציין את FONT_PATH."
+
+#, c-format
+#~ msgid "unable to open UI font: %s"
+#~ msgstr "לא ניתן לפתוח את קובץ גופן הממשק: %s"
+
+#~ msgid "the UI font file is empty"
+#~ msgstr "קובץ גופן הממשק ריק."
+
+#~ msgid "PlainrootDE"
+#~ msgstr "PlainrootDE"

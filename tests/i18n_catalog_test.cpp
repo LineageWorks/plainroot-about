@@ -5,8 +5,9 @@
 #include <iostream>
 
 int main(int argc, char** argv) {
-  if (argc != 5) {
-    std::cerr << "usage: i18n_catalog_test LOCALE LANGUAGE EXPECTED ROOT\n";
+  if (argc != 6) {
+    std::cerr << "usage: i18n_catalog_test LOCALE LANGUAGE EXPECTED_CLOSE "
+                 "EXPECTED_FONT_ERROR ROOT\n";
     return 2;
   }
 
@@ -29,7 +30,7 @@ int main(int argc, char** argv) {
               << (language_tag == nullptr ? "<null>" : language_tag) << '\n';
     return 1;
   }
-  if (plainroot_i18n_bind_domain_v1("plainroot-about", argv[4], error.data(),
+  if (plainroot_i18n_bind_domain_v1("plainroot-about", argv[5], error.data(),
                                   error.size()) != PLAINROOT_I18N_RESULT_OK) {
     std::cerr << "FAIL: could not bind About catalog: " << error.data() << '\n';
     return 1;
@@ -41,6 +42,15 @@ int main(int argc, char** argv) {
     std::cerr << "FAIL: expected localized Close label " << argv[3]
               << ", got " << (translated == nullptr ? "<null>" : translated)
               << '\n';
+    return 1;
+  }
+
+  constexpr char font_error[] =
+      "unable to resolve system fonts for the active language";
+  translated = plainroot_i18n_gettext_v1("plainroot-about", font_error);
+  if (translated == nullptr || std::strcmp(translated, argv[4]) != 0) {
+    std::cerr << "FAIL: expected localized font error " << argv[4] << ", got "
+              << (translated == nullptr ? "<null>" : translated) << '\n';
     return 1;
   }
 

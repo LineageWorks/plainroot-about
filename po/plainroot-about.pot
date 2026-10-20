@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR PlainrootDE contributors
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the plainroot-about package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: plainroot-about 0.1.0\n"
+"Project-Id-Version: plainroot-about\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-11 18:00+0300\n"
+"POT-Creation-Date: 2026-10-20 20:09+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,104 +17,101 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/main.cpp:81
+#: src/main.cpp:70 src/main.cpp:74
 msgid "Usage: plainroot-about [FONT_PATH]"
 msgstr ""
 
-#: src/main.cpp:87
-#: src/main.cpp:116
+#: src/main.cpp:103 src/about_ui.cpp:101
 msgid "About PlainrootDE"
 msgstr ""
 
-#: src/about_ui.cpp:56
-#, c-format
-#: src/about_ui.cpp:62
-#: src/about_ui.cpp:70
+#: src/about_ui.cpp:37
 msgid "unable to load the default UI theme"
 msgstr ""
 
-#: src/about_ui.cpp:96
+#: src/about_ui.cpp:67
+msgid "unable to resolve system fonts for the active language"
+msgstr ""
+
+#: src/about_ui.cpp:77
 msgid "unable to create the About PlainrootDE UI"
 msgstr ""
 
-#: src/about_ui.cpp:107
+#: src/about_ui.cpp:88 src/about_ui.cpp:109
 msgid "unable to assemble the About page"
 msgstr ""
 
-#: src/about_ui.cpp:128
-msgid "PlainrootDE"
-msgstr ""
-
-#: src/about_ui.cpp:130
+#: src/about_ui.cpp:124
 msgid "A Wayland desktop for PlainrootOS."
 msgstr ""
 
-#: src/about_ui.cpp:132
+#: src/about_ui.cpp:126
 msgid "About the project"
 msgstr ""
 
-#: src/about_ui.cpp:135
+#: src/about_ui.cpp:129
 msgid ""
 "PlainrootDE is an open effort to build a cohesive Linux desktop from "
 "focused, reusable components."
 msgstr ""
 
-#: src/about_ui.cpp:139
+#: src/about_ui.cpp:133
 msgid ""
 "The goal is a polished and adaptable daily environment, with libraries that "
 "remain useful across different applications."
 msgstr ""
 
-#: src/about_ui.cpp:143
+#: src/about_ui.cpp:137
 msgid "What guides the project"
 msgstr ""
 
-#: src/about_ui.cpp:146
+#: src/about_ui.cpp:140
 msgid ""
 "Wayland-native: build on standard protocols and work across compositors."
 msgstr ""
 
-#: src/about_ui.cpp:150
+#: src/about_ui.cpp:144
 msgid "Keyboard-first: make navigation work well without a pointer."
 msgstr ""
 
-#: src/about_ui.cpp:154
+#: src/about_ui.cpp:148
 msgid ""
 "Composable: let applications create their own views and higher-level "
 "controls."
 msgstr ""
 
-#: src/about_ui.cpp:157
+#: src/about_ui.cpp:151
 msgid "A family of focused projects"
 msgstr ""
 
-#: src/about_ui.cpp:160
+#: src/about_ui.cpp:154
 msgid "plainroot-wayland — display, window, output, and input APIs"
 msgstr ""
 
-#: src/about_ui.cpp:163
+#: src/about_ui.cpp:157
 msgid ""
-"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and Vulkan "
-"rendering"
+"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and "
+"Vulkan rendering"
 msgstr ""
 
-#: src/about_ui.cpp:167
+#: src/about_ui.cpp:161
 msgid ""
-"plainroot-ui and plainroot-toolkit — reusable widgets and application lifecycle"
+"plainroot-ui and plainroot-toolkit — reusable widgets and application "
+"lifecycle"
 msgstr ""
 
-#: src/about_ui.cpp:171
+#: src/about_ui.cpp:165
 msgid "plainroot-image — raster image decoding for desktop apps"
 msgstr ""
 
-#: src/about_ui.cpp:173
+#: src/about_ui.cpp:167
 msgid "PlainrootDE is in active development."
 msgstr ""
 
-#: src/about_ui.cpp:177
+#: src/about_ui.cpp:171
 msgid "Close"
 msgstr ""
 
-#: src/about_ui.cpp:183
+#: src/about_ui.cpp:177
 msgid "unable to set the About page as the window content"
 msgstr ""

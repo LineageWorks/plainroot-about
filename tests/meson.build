@@ -19,15 +19,29 @@ i18n_catalog_test = executable(
 
 catalog_root = meson.project_build_root() / 'po'
 foreach locale_case : [
-  ['de', 'de_DE.UTF-8', 'de-DE', 'Schließen'],
-  ['ru', 'ru_RU.UTF-8', 'ru-RU', 'Закрыть'],
-  ['ar', 'ar_EG.UTF-8', 'ar-EG', 'إغلاق'],
-  ['he', 'he_IL.UTF-8', 'he-IL', 'סגירה'],
+  [
+    'de', 'de_DE.UTF-8', 'de-DE', 'Schließen',
+    'Die passenden Systemschriften für die aktive Sprache konnten nicht ermittelt werden.',
+  ],
+  [
+    'ru', 'ru_RU.UTF-8', 'ru-RU', 'Закрыть',
+    'Не удалось определить системные шрифты для текущего языка.',
+  ],
+  [
+    'ar', 'ar_EG.UTF-8', 'ar-EG', 'إغلاق',
+    'تعذّر العثور على خطوط النظام المناسبة للغة الحالية.',
+  ],
+  [
+    'he', 'he_IL.UTF-8', 'he-IL', 'סגירה',
+    'לא ניתן לאתר את גופני המערכת המתאימים לשפה הפעילה.',
+  ],
 ]
   test(
     'About gettext runtime ' + locale_case[0],
     i18n_catalog_test,
-    args: [locale_case[1], locale_case[2], locale_case[3], catalog_root],
+    args: [
+      locale_case[1], locale_case[2], locale_case[3], locale_case[4], catalog_root,
+    ],
     env: ['LANGUAGE=' + locale_case[0]],
   )
 endforeach
