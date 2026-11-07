@@ -101,7 +101,7 @@ msgid ""
 msgstr ""
 
 #: src/about_ui.cpp:165
-msgid "plainroot-image — raster image decoding for desktop apps"
+msgid "plainroot-image — raster decoding and SVG rendering for desktop apps"
 msgstr ""
 
 #: src/about_ui.cpp:167

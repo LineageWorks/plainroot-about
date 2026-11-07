@@ -114,10 +114,9 @@ msgstr ""
 "управление жизненным циклом приложений"
 
 #: src/about_ui.cpp:165
-msgid "plainroot-image — raster image decoding for desktop apps"
-msgstr ""
-"plainroot-image — декодирование растровых изображений для приложений "
-"рабочего стола"
+msgid "plainroot-image — raster decoding and SVG rendering for desktop apps"
+msgstr "plainroot-image — декодирование растровых изображений и отрисовка SVG "
+"для настольных приложений"
 
 #: src/about_ui.cpp:167
 msgid "PlainrootDE is in active development."

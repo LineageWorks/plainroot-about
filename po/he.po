@@ -111,8 +111,8 @@ msgstr ""
 "היישום"
 
 #: src/about_ui.cpp:165
-msgid "plainroot-image — raster image decoding for desktop apps"
-msgstr "plainroot-image — פענוח תמונות רסטר ליישומי שולחן עבודה"
+msgid "plainroot-image — raster decoding and SVG rendering for desktop apps"
+msgstr "plainroot-image — פענוח תמונות רסטר ורינדור SVG ליישומי שולחן עבודה"
 
 #: src/about_ui.cpp:167
 msgid "PlainrootDE is in active development."

@@ -113,8 +113,8 @@ msgstr ""
 "دورة حياة التطبيقات"
 
 #: src/about_ui.cpp:165
-msgid "plainroot-image — raster image decoding for desktop apps"
-msgstr "plainroot-image — فك ترميز الصور النقطية لتطبيقات سطح المكتب"
+msgid "plainroot-image — raster decoding and SVG rendering for desktop apps"
+msgstr "plainroot-image — فك ترميز الصور النقطية وعرض SVG لتطبيقات سطح المكتب"
 
 #: src/about_ui.cpp:167
 msgid "PlainrootDE is in active development."

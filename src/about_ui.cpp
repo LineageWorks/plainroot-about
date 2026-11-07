@@ -162,7 +162,8 @@ bool AboutUi::build(plainroot_ui_button_activated_fn close_callback,
                    "application lifecycle"),
                  PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content,
-                 _("plainroot-image — raster image decoding for desktop apps"),
+                 _("plainroot-image — raster decoding and SVG rendering for "
+                   "desktop apps"),
                  PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
       !add_label(content, _("PlainrootDE is in active development."),
                  PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error))
