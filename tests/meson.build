@@ -15,6 +15,7 @@ i18n_catalog_test = executable(
   'plainroot-about-i18n-tests',
   'i18n_catalog_test.cpp',
   dependencies: i18n_dep,
+  build_by_default: get_option('build_tests'),
 )
 
 catalog_root = meson.project_build_root() / 'po'
