@@ -27,6 +27,8 @@ class AboutUi final {
               std::string* error);
   bool add_label(plainroot_ui_widget* parent, const char* text,
                  uint32_t color_role, std::string* error);
+  bool add_paragraph(plainroot_ui_widget* parent, const char* text,
+                     std::string* error);
 
   plainroot_ui_context* context_ = nullptr;
   plainroot_toolkit_app_bar* app_bar_ = nullptr;

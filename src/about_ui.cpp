@@ -1,6 +1,7 @@
 #include "about_ui.hpp"
 
 #include <plainroot/i18n/i18n.h>
+#include <plainroot/ui/content.h>
 
 #include <cstdio>
 #include <cstddef>
@@ -96,6 +97,19 @@ bool AboutUi::add_label(plainroot_ui_widget* parent, const char* text,
   return append(parent, label, error);
 }
 
+bool AboutUi::add_paragraph(plainroot_ui_widget* parent, const char* text,
+                           std::string* error) {
+  auto* paragraph = plainroot_ui_rich_text_create_v1(context_, 0.0F, 0.0F);
+  if (paragraph == nullptr ||
+      plainroot_ui_rich_text_append_v1(
+          paragraph, text, length(text), PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3,
+          0, nullptr, 0, nullptr, nullptr) != PLAINROOT_UI_RESULT_OK) {
+    set_error(error, "unable to assemble the About page");
+    return false;
+  }
+  return append(parent, paragraph, error);
+}
+
 bool AboutUi::build(plainroot_ui_button_activated_fn close_callback,
                     void* close_user_data, std::string* error) {
   const char* title = _("About PlainrootDE");
@@ -111,7 +125,8 @@ bool AboutUi::build(plainroot_ui_button_activated_fn close_callback,
   }
   auto* screen = plainroot_ui_box_create_v1(
       context_, PLAINROOT_UI_AXIS_VERTICAL, 0.0F, 1.0F);
-  auto* scroll = plainroot_ui_scroll_area_create_v1(context_, 0.0F, 0.0F, 1.0F);
+  auto* scroll =
+      plainroot_ui_vertical_scroll_area_create_v1(context_, 0.0F, 0.0F, 1.0F);
   auto* padding =
       plainroot_ui_padding_create_v1(context_, 30.0F, 28.0F, 30.0F, 28.0F, 1.0F);
   auto* content = plainroot_ui_box_create_v1(
@@ -120,53 +135,57 @@ bool AboutUi::build(plainroot_ui_button_activated_fn close_callback,
       !append(screen, scroll, error) || !append(scroll, padding, error) ||
       !append(padding, content, error))
     return false;
+  if (plainroot_ui_scroll_area_set_keyboard_navigation_v1(scroll, 1) !=
+      PLAINROOT_UI_RESULT_OK) {
+    set_error(error, "unable to assemble the About page");
+    return false;
+  }
 
   if (!add_label(content, _("A Wayland desktop for PlainrootOS."),
                  PLAINROOT_UI_COLOR_PRIMARY_V3, error) ||
       !add_label(content, _("About the project"),
                  PLAINROOT_UI_COLOR_ON_SURFACE_V3, error) ||
-      !add_label(content,
-                 _("PlainrootDE is an open effort to build a cohesive "
-                   "Linux desktop from focused, reusable components."),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content,
-                 _("The goal is a polished and adaptable daily environment, "
-                   "with libraries that remain useful across different "
-                   "applications."),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
+      !add_paragraph(content,
+                     _("PlainrootDE is an open effort to build a cohesive "
+                        "Linux desktop from focused, reusable components."),
+                     error) ||
+      !add_paragraph(content,
+                     _("The goal is a polished and adaptable daily environment, "
+                        "with libraries that remain useful across different "
+                        "applications."),
+                     error) ||
       !add_label(content, _("What guides the project"),
                  PLAINROOT_UI_COLOR_ON_SURFACE_V3, error) ||
-      !add_label(content,
-                 _("Wayland-native: build on standard protocols and work "
-                   "across compositors."),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content,
-                 _("Keyboard-first: make navigation work well without a "
-                   "pointer."),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content,
-                 _("Composable: let applications create their own views and "
-                   "higher-level controls."),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
+      !add_paragraph(content,
+                     _("Wayland-native: build on standard protocols and work "
+                        "across compositors."),
+                     error) ||
+      !add_paragraph(content,
+                     _("Keyboard-first: make navigation work well without a "
+                        "pointer."),
+                     error) ||
+      !add_paragraph(content,
+                     _("Composable: let applications create their own views and "
+                        "higher-level controls."),
+                     error) ||
       !add_label(content, _("A family of focused projects"),
                  PLAINROOT_UI_COLOR_ON_SURFACE_V3, error) ||
-      !add_label(content,
-                 _("plainroot-wayland — display, window, output, and input APIs"),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content,
-                 _("plainroot-render and plainroot-gfx-vulkan — shared drawing "
-                   "contracts and Vulkan rendering"),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content,
-                 _("plainroot-ui and plainroot-toolkit — reusable widgets and "
-                   "application lifecycle"),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content,
-                 _("plainroot-image — raster decoding and SVG rendering for "
-                   "desktop apps"),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error) ||
-      !add_label(content, _("PlainrootDE is in active development."),
-                 PLAINROOT_UI_COLOR_ON_SURFACE_VARIANT_V3, error))
+      !add_paragraph(content,
+                     _("plainroot-wayland — display, window, output, and input APIs"),
+                     error) ||
+      !add_paragraph(content,
+                     _("plainroot-render and plainroot-gfx-vulkan — shared drawing "
+                        "contracts and Vulkan rendering"),
+                     error) ||
+      !add_paragraph(content,
+                     _("plainroot-ui and plainroot-toolkit — reusable widgets and "
+                        "application lifecycle"),
+                     error) ||
+      !add_paragraph(content,
+                     _("plainroot-image — raster decoding and SVG rendering for "
+                        "desktop apps"),
+                     error) ||
+      !add_paragraph(content, _("PlainrootDE is in active development."), error))
     return false;
 
   const char* close_label = _("Close");

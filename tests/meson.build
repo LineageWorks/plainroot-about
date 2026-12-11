@@ -46,3 +46,24 @@ foreach locale_case : [
     env: ['LANGUAGE=' + locale_case[0]],
   )
 endforeach
+
+about_layout_test = executable(
+  'plainroot-about-layout-test',
+  ['about_layout_test.cpp', '../src/about_ui.cpp'],
+  include_directories: include_directories('../src'),
+  dependencies: [toolkit_dep, ui_dep, i18n_dep],
+  build_by_default: get_option('build_tests'),
+)
+
+foreach layout_case : [
+  ['en', 'en_US.UTF-8'],
+  ['ar', 'ar_EG.UTF-8'],
+  ['he', 'he_IL.UTF-8'],
+]
+  test(
+    'About narrow layout and keyboard scroll ' + layout_case[0],
+    about_layout_test,
+    args: [layout_case[1], catalog_root],
+    env: ['LANGUAGE=' + layout_case[0]],
+  )
+endforeach

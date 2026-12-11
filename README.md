@@ -6,8 +6,8 @@ principles, and the roles of the shared libraries.
 
 ## Build
 
-Build `plainroot-core`, `plainroot-wayland`, `plainroot-ui`, `plainroot-render`,
-`plainroot-gfx-vulkan`, and `plainroot-toolkit` first. Configure this project with
+Build `plainroot-core`, `plainroot-wayland`, `plainroot-ui` (0.34.17 or later),
+`plainroot-render`, `plainroot-gfx-vulkan`, and `plainroot-toolkit` first. Configure this project with
 their uninstalled Meson metadata so source changes do not require installation:
 
 ```sh
@@ -26,8 +26,9 @@ From the PlainrootDE workspace, select a locale for the About app with
 `just --set locale ru run-about`. `just run-about` defaults to English; use
 `just --set locale system run-about` to follow the session locale. The selector
 accepts `system`, `en`, `de`, `ru`, `ar`, or `he`.
-Arabic and Hebrew select right-to-left UI direction. Mixed-direction layout
-with Latin project names still needs end-to-end visual verification.
+Arabic and Hebrew select right-to-left UI direction. The descriptions wrap
+within the window. When the page overflows, focus it to scroll with Page Up,
+Page Down, Home, and End.
 The app follows the selected generated theme through `plainroot-toolkit`,
 including startup selection and later `ActiveTheme` and `ColorScheme` changes.
 If settings are unavailable, its built-in theme remains active.
