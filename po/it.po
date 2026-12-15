@@ -1,0 +1,132 @@
+# Italian translations for plainroot-about.
+# Copyright (C) 2026 PlainrootDE contributors
+# This file is distributed under the same license as plainroot-about.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-about 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-20 20:09+0300\n"
+"PO-Revision-Date: 2026-12-09 11:26+0200\n"
+"Last-Translator: PlainrootDE contributors\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/main.cpp:70 src/main.cpp:74
+msgid "Usage: plainroot-about [FONT_PATH]"
+msgstr "Uso: plainroot-about [FONT_PATH]"
+
+#: src/main.cpp:103 src/about_ui.cpp:101
+msgid "About PlainrootDE"
+msgstr "Informazioni su PlainrootDE"
+
+#: src/about_ui.cpp:37
+msgid "unable to load the default UI theme"
+msgstr "Impossibile caricare il tema predefinito dell'interfaccia."
+
+#: src/about_ui.cpp:67
+msgid "unable to resolve system fonts for the active language"
+msgstr "Impossibile individuare i font di sistema per la lingua attiva."
+
+#: src/about_ui.cpp:77
+msgid "unable to create the About PlainrootDE UI"
+msgstr "Impossibile creare l'interfaccia di Informazioni su PlainrootDE."
+
+#: src/about_ui.cpp:88 src/about_ui.cpp:109
+msgid "unable to assemble the About page"
+msgstr "Impossibile comporre la pagina Informazioni."
+
+#: src/about_ui.cpp:124
+msgid "A Wayland desktop for PlainrootOS."
+msgstr "Un desktop Wayland per PlainrootOS."
+
+#: src/about_ui.cpp:126
+msgid "About the project"
+msgstr "Informazioni sul progetto"
+
+#: src/about_ui.cpp:129
+msgid ""
+"PlainrootDE is an open effort to build a cohesive Linux desktop from "
+"focused, reusable components."
+msgstr "PlainrootDE è un'iniziativa aperta per creare un desktop Linux coerente con componenti specializzati e riutilizzabili."
+
+#: src/about_ui.cpp:133
+msgid ""
+"The goal is a polished and adaptable daily environment, with libraries that "
+"remain useful across different applications."
+msgstr "L'obiettivo è offrire un ambiente quotidiano curato e adattabile, con librerie utili in applicazioni diverse."
+
+#: src/about_ui.cpp:137
+msgid "What guides the project"
+msgstr "I principi guida del progetto"
+
+#: src/about_ui.cpp:140
+msgid ""
+"Wayland-native: build on standard protocols and work across compositors."
+msgstr "Nativo per Wayland: basato su protocolli standard e compatibile con diversi compositori."
+
+#: src/about_ui.cpp:144
+msgid "Keyboard-first: make navigation work well without a pointer."
+msgstr "Progettato prima di tutto per la tastiera: la navigazione funziona bene anche senza puntatore."
+
+#: src/about_ui.cpp:148
+msgid ""
+"Composable: let applications create their own views and higher-level "
+"controls."
+msgstr "Componibile: consente alle applicazioni di creare viste e controlli di livello superiore."
+
+#: src/about_ui.cpp:151
+msgid "A family of focused projects"
+msgstr "Una famiglia di progetti specializzati"
+
+#: src/about_ui.cpp:154
+msgid "plainroot-wayland — display, window, output, and input APIs"
+msgstr "plainroot-wayland — API per display, finestre, uscite video e input"
+
+#: src/about_ui.cpp:157
+msgid ""
+"plainroot-render and plainroot-gfx-vulkan — shared drawing contracts and "
+"Vulkan rendering"
+msgstr "plainroot-render e plainroot-gfx-vulkan — contratti di disegno condivisi e rendering Vulkan"
+
+#: src/about_ui.cpp:161
+msgid ""
+"plainroot-ui and plainroot-toolkit — reusable widgets and application "
+"lifecycle"
+msgstr "plainroot-ui e plainroot-toolkit — widget riutilizzabili e ciclo di vita delle applicazioni"
+
+#: src/about_ui.cpp:165
+msgid "plainroot-image — raster decoding and SVG rendering for desktop apps"
+msgstr "plainroot-image — decodifica raster e rendering SVG per le app desktop"
+
+#: src/about_ui.cpp:167
+msgid "PlainrootDE is in active development."
+msgstr "PlainrootDE è in sviluppo attivo."
+
+#: src/about_ui.cpp:171
+msgid "Close"
+msgstr "Chiudi"
+
+#: src/about_ui.cpp:177
+msgid "unable to set the About page as the window content"
+msgstr "Impossibile impostare la pagina Informazioni come contenuto della finestra."
+
+#~ msgid "plainroot-about: no supported system font found; pass FONT_PATH"
+#~ msgstr ""
+#~ "plainroot-about: Keine unterstützte Systemschrift gefunden; geben Sie "
+#~ "FONT_PATH an."
+
+#, c-format
+#~ msgid "unable to open UI font: %s"
+#~ msgstr "UI-Schriftdatei kann nicht geöffnet werden: %s"
+
+#~ msgid "the UI font file is empty"
+#~ msgstr "Die Schriftdatei der Benutzeroberfläche ist leer."
+
+#~ msgid "PlainrootDE"
+#~ msgstr "PlainrootDE"

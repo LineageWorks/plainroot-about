@@ -1,7 +1,7 @@
 i18n = import('i18n')
 i18n.gettext(
   'plainroot-about',
-  languages: ['ar', 'de', 'he', 'ru'],
+  languages: ['ar', 'de', 'he', 'ru', 'it'],
   args: [
     '--keyword=_',
     '--keyword=_F',
